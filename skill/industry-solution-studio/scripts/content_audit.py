@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-# > **版本**：v1.1 | **类型**：🛠️ | **日期**：2026-12-28 | **状态**：活跃
+# > **版本**：v1.2 | **类型**：🛠️ | **日期**：2026-12-28 | **状态**：活跃
 # > **用途**：行业解决方案内容审计——把规则库 R1-R177 中可机械化的 29 项变成断言，配置驱动（references/configs/industries/*.yaml + lexicon.yaml）
-# > **依赖**：stdlib + PyYAML（可选：缺 yaml 时配置不生效，退化为通用检查）
+# > **依赖**：stdlib + PyYAML（必需：缺 yaml 时 A30 显式 FAIL，不静默放行）
 # > **判据域**：单份 Markdown 全文 | **量具**：正则/计数/表列数/YAML 配置 | **窗口**：全文
-# > **来源**：整合自业务空间行业推演 _tools/content_audit.py v1.0（2026-11-26）
-# > **变更**：v1.0→v1.1（2026-12-28）①Q博士 标准头 ②默认行业识别改「detect 配置优先，文件名兜底」（原逻辑把激光误判 semiconductor）③新增 --self-test 双向负控（配置识别正控/负控）
-"""content_audit.py —— 行业解决方案内容审计器 v1.1
+# > **来源**：整合自业务空间行业推演 content_audit 脚本 v1.0（2026-11-26）
+# > **变更**：v1.0→v1.1（2026-12-28）①标准化头 ②默认行业识别改「detect 配置优先，文件名兜底」（原逻辑把激光误判 semiconductor）③新增 --self-test 双向负控（配置识别正控/负控）｜v1.1→v1.2（2026-12-28）④缺 PyYAML/配置未加载时 A30 显式 FAIL 并提示（原 `if not lex: return []` 静默 PASS）⑤--self-test 增配置完整性断言
+"""content_audit.py —— 行业解决方案内容审计器 v1.2
 把规则库 R1-R177 里可机械化的 29 项变成断言，每次改完自动跑。
 用法: python content_audit.py <file.md> [--industry <id>] [--edition internal|external] [--self-test]
 退出码: 0 全通过 / 1 有 FAIL
@@ -469,10 +469,11 @@ def _(t, ctx):
 
 @check("A30", "行业交叉严查（R121·词库+族驱动）")
 def _(t, ctx):
+    inds = _load_industries(); lex, fams = _load_lexicon()
+    if not inds or not lex:
+        return ["配置未加载（缺 PyYAML 或 references/configs 不全）→ A30 未执行；请 pip install pyyaml 后重跑"]
     iid, cfg = _detect_industry(t)
     if not cfg: return []
-    lex, fams = _load_lexicon()
-    if not lex: return []
     my_fam = cfg.get('family')
     same = set()
     if my_fam and my_fam in fams:
@@ -551,6 +552,12 @@ def _self_test():
     mark = 'PASS' if got is None else 'FAIL'
     if got is not None: ok = False
     print(f'  [负控] {mark} 期望 None 实得 {got}')
+    _inds = _load_industries(); _lex, _fams = _load_lexicon()
+    if len(_inds) < 3 or not _lex:
+        ok = False
+        print(f'  [配置] FAIL 配置未加载（industries={len(_inds)} lexicon={len(_lex)}）→ 缺 PyYAML 或 references/configs 不全')
+    else:
+        print(f'  [配置] PASS industries={len(_inds)} lexicon={len(_lex)}')
     print('  --self-test:', 'PASS' if ok else 'FAIL')
     return 0 if ok else 1
 
