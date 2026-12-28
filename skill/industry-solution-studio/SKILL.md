@@ -11,8 +11,10 @@ description: |
 space_scope: universal
 reuse_depth: org-parameterized
 scope_axis: business
+layer: 叶·行业方案
 usage_class: 业务类
 trust_level: notification
+task_type: 行业解决方案生产
 version: 1.0.0-ext
 agent_created: true
 distribute_external: yes
