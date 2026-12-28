@@ -1,0 +1,106 @@
+# 行业词库 v1.0（唯一真相源）
+# 设计目的：根治"两两列举"的 O(N²) 问题——加行业只在此加一组词，不改其他行业配置、不改代码
+#
+# 用法：检查器 A30 读本文件 → 识别文档行业 → 取「本行业族之外」的 strong 词做扫描
+#
+# 分级说明：
+#   strong：该行业**专属**词，出现在其他行业方案里必属污染（如"晶圆"只在半导体）
+#   weak：**跨行业通用**词，不报（如"洁净室"半导体/光伏/医药都用）
+
+families:
+  pan_semiconductor:
+    name: 泛半导体族
+    note: 族内工艺相近，交叉引用不算污染
+    members: [semiconductor, photovoltaic, display, led]
+  marine:
+    name: 船舶海事族
+    members: [maritime, offshore, port]
+  discrete_mfg:                # 离散制造族
+    name: 离散制造族
+    members: [laser]           # 2026-12-28 加入 laser；后续可扩 3c / lithium / robot / auto_parts
+
+# ===== 词库 =====
+# 格式：行业ID: { strong: [...], weak: [...] }
+lexicon:
+  semiconductor:
+    strong:
+      - SEMI
+      - Copy Exactly
+      - EFEM
+      - SECS/GEM
+      - 晶圆
+      - 光刻
+      - 刻蚀
+      - 薄膜沉积
+      - 封测
+      - 键合
+      - AOI
+      - ATE 测试
+      - CCL
+      - 前道
+    weak:
+      - 后道
+      - 洁净室
+      - 无尘
+      - 洁净
+
+  maritime:
+    strong:
+      - 海事
+      - 船级社
+      - ECDIS
+      - DNV
+      - CCS
+      - IEC 60945
+      - IACS
+      - 机舱
+      - 桥楼
+      - 船电
+      - NMEA
+      - 盐雾
+      - 舵角
+      - 压载水
+      - 内河
+    weak:
+      - 航行
+      - 港口
+      - 船东
+      - 三防
+
+  photovoltaic:
+    strong:
+      - 电池片
+      - 组件功率
+      - 丝网印刷
+      - 镀膜
+      - PECVD
+      - EL 检测
+      - IV 测试
+      - 单晶
+      - 多晶
+      - 硅片
+      - 串焊
+      - 层压
+    weak:
+      - 逆变器
+      - 储能
+
+  laser:
+    strong:
+      - 振镜
+      - 打标
+      - 激光切割
+      - 激光焊接
+    weak:
+      - 焊接
+      - 切割
+      - 控制卡
+      - 上位机
+
+  # 预留位（加行业时在此加一组，不改任何其他文件）
+  # display:
+  #   strong: [面板, 液晶, OLED, 背光, 偏光片]
+  # lithium:
+  #   strong: [电芯, 极片, 卷绕, 叠片, 化成, 分容]
+  # 3c:
+  #   strong: [SMT, 贴片, 回流焊, 组装]

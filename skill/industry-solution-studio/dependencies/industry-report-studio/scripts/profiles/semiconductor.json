@@ -1,0 +1,120 @@
+{
+  "_version": "v1.0",
+  "industry": "semiconductor",
+  "doc_hint": "半导体/阿普奇IPC半导体行业解决方案_对外版_v2.1_20261116.md",
+  "appendix_heading": "## 附录 F",
+  "scene_id_pattern": "(?<![A-Za-z0-9])([A-F])(\\d{1,2})(?![0-9])",
+  "_judge_criteria": [
+    "IPC 装入设备或产线，不是办公 IT",
+    "运行环境有洁净、振动或连续运行要求",
+    "采购决策跟随设备 BOM，而非 IT 集采"
+  ],
+  "classes": {
+    "A": {
+      "name": "前道制程",
+      "scenes": [
+        "A1 光刻",
+        "A2 刻蚀/沉积/清洗",
+        "A3 热处理/扩散"
+      ]
+    },
+    "B": {
+      "name": "量测检测",
+      "scenes": [
+        "B1 AOI/晶圆检测",
+        "B2 CD/套刻量测",
+        "B3 X-ray/SAM/电子束"
+      ]
+    },
+    "C": {
+      "name": "中道封装",
+      "scenes": [
+        "C1 固晶/倒装/焊线",
+        "C2 切割/研磨/抛光",
+        "C3 EFEM 晶圆搬运"
+      ]
+    },
+    "D": {
+      "name": "后道测试",
+      "scenes": [
+        "D1 ATE 测试站",
+        "D2 Burn-in/SLT",
+        "D3 分选/编带"
+      ]
+    },
+    "E": {
+      "name": "厂务物流",
+      "scenes": [
+        "E1 AMHS 自动搬运",
+        "E2 SECS/GEM 网关",
+        "E3 厂务 SCADA/洁净监控"
+      ]
+    },
+    "F": {
+      "name": "设备 HMI",
+      "scenes": [
+        "F1 设备操作面板",
+        "F2 产线工位终端",
+        "F3 远程运维/看板"
+      ]
+    }
+  },
+  "edge_scenes": [
+    "E3",
+    "F2"
+  ],
+  "customer_types": [
+    "检测/量测设备商",
+    "制程/封装设备商",
+    "测试设备商/服务商",
+    "晶圆厂/集成商",
+    "国产化产线"
+  ],
+  "segments": {
+    "前道制程": {
+      "requirement": "Copy Exactly + 7 年供货 + 信息安全",
+      "our_position": "无主控案例，只做数据 PC"
+    },
+    "量测检测": {
+      "requirement": "一致性 + 洁净",
+      "our_position": "已放量（AK 弹匣占半导体收入 16%）"
+    },
+    "中道封装": {
+      "requirement": "一致性与振动",
+      "our_position": "有客户，未成规模"
+    },
+    "后道测试": {
+      "requirement": "长稳与数据完整",
+      "our_position": "有 4U 成交记录"
+    },
+    "厂务物流": {
+      "requirement": "基本无（IT 预算）",
+      "our_position": "网关可切入"
+    }
+  },
+  "market_segments": [
+    "前道（体系驱动）",
+    "检测（算力与集成驱动）",
+    "厂务（IT 成本驱动）"
+  ],
+  "future_requirements": [
+    "无风扇+65W+多槽",
+    "一致性体系",
+    "5+7 年长供货",
+    "IEC 62443-4-2",
+    "8 路 PoE 一体",
+    "NPU 算力",
+    "国产化双线（飞腾+海光）"
+  ],
+  "scene_id_context": [
+    "场景\\s*([ABCDEF]\\d{1,2})",
+    "见\\s*([ABCDEF]\\d{1,2})\\s*(?:场景|对应)"
+  ],
+  "_scene_id_note": "只校验显式写作「场景 X1」或「见 X1 场景」的引用；型号代码（E10/C86/G3/E7 系）不参与，避免判据域错配",
+  "not_fit_for": [
+    "前道主控要求 Copy Exactly 审核通过的项目",
+    "要求 NPU 算力（36 TOPS 级）且不接受 GPU 方案",
+    "要求全国产化整线（CPU+OS+总线）"
+  ],
+  "_not_fit_note": "第五共性：主动声明不适用场景，用于建立可信度与避免无效投入"
+}

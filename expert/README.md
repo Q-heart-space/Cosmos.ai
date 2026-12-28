@@ -21,6 +21,10 @@
 | [`governance-deep-audit/`](governance-deep-audit/) | 🎯 **治理深审** —— 🅑 「**为什么会这样，怎么根治？**」（🅑 诊断结构性缺陷 → 出路图） |
 | [`qdr-full-chain-audit/`](qdr-full-chain-audit/) | 🎯 **全链路审计** —— 🅑 「**有没有遗漏？**」（🅑 批量跑 → 分类 → 分流 → 修 → 验） |
 | [`qdr-meta-governance-review/`](qdr-meta-governance-review/) | 🎯 **元治理审视** —— 🅑 「**这地方有问题吗？**」（🅑 入口审查 ／ 六维过审） |
+| [`infrastructure-audit/`](infrastructure-audit/) | 🎯 **基础设施审计** —— 🅑 「**建之前，存量查过没有？**」（🅑 查存量协议 ／ 判据先行） |
+| [`meta-audit-corrector/`](meta-audit-corrector/) | 🎯 **元审计纠偏** —— 🅑 「**审出来的结论本身，有没有偏？**」 |
+| [`skill-review/`](skill-review/) | 🎯 **技能审阅** —— 🅑 「**这份技能写得对不对、完不完整？**」（🅑 只审不改） |
+| [`nine-dimension-interrogation-pipeline/`](nine-dimension-interrogation-pipeline/) | 🎯 **九维递进追问** —— 🅑 「**根因到底在哪？**」（🅑 从基线到递归自审） |
 
 ## 二、🎯 治理与规划 —— 🅑 我想清楚
 
@@ -28,6 +32,7 @@
 |:--|:--|
 | [`governance-audit-team/`](governance-audit-team/) | 🎯 **治理审计团**（🅑 **一支编队**）—— 🅑 入口审视 → 规划 → 全链路 → 对抗审查 → 深审收口 |
 | [`qdr-deep-governance-planning/`](qdr-deep-governance-planning/) | 🎯 **深度治理规划** —— 🅑 「**这个话题要挖到哪一层？**」⇒ 🅑 可执行分解 |
+| [`qdr-new-script-pipeline/`](qdr-new-script-pipeline/) | 🎯 **新脚本落地流程** —— 🅑 「**这个治理脚本怎么建才合规？**」（🅑 创建 → 注册 → 三验 → 接线） |
 
 ## 三、🎯 决策 —— 🅑 我拍板
 
@@ -47,6 +52,7 @@
 | 🎑 专家 | 🎯 他会问什么 |
 |:--|:--|
 | [`repair-expert/`](repair-expert/) | 🎯 **修复专家** —— 🅑 「**这东西坏了，🅑 根因在哪？**」 |
+| [`governance-repair-team/`](governance-repair-team/) | 🎯 **治理修复团**（🅑 **一支编队**）—— 🅑 「**发现问题 → 修到不再犯**」 |
 
 ---
 

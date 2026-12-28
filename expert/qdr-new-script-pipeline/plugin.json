@@ -1,0 +1,44 @@
+{
+  "name": "qdr-new-script-pipeline",
+  "version": "1.13.0-ext",
+  "description": "Q博士空间新建/修改治理脚本的标准落地流程。当用户要求在 scripts/ 下创建新脚本、修改已建脚本、扩展治理检查器、或新增工具时触发，确保脚本创建→回路注册→落地三验(真跑+零污染+全步骤)→副作用/纯逻辑分离→改脚本四层影响面检查(反模式#61)→Step 2.9 检测器语义设计检查(反模式#63覆盖检测维·四问门禁+第0问职责受控+第0.5问SDP三轴声明)→Step 2.10 新资产收尾四面(注册/接线/入池/入册·判据=manifest-completeness rc0)→**Step 2.11 硬编码／宿主绑定检查**（人类 2026-10-07 硬编码令：新件出生即不得宿主绑定，判据复用现成模式表、不另立第二套）→write_guard登记→规划更新→全链路审计复跑闭环。（版本变更史见正文「变更历史」）",
+  "author": {
+    "name": "Q博士 / Dr.Q",
+    "email": "qdoctor@local"
+  },
+  "agents": [
+    "./agents/qdr-new-script-pipeline.md"
+  ],
+  "expertType": "agent",
+  "agentName": "qdr-new-script-pipeline",
+  "displayName": {
+    "en": "Qdr New Script Pipeline",
+    "zh": "脚本落地专家"
+  },
+  "profession": {
+    "en": "Qdr New Script Pipeline",
+    "zh": "脚本落地专家"
+  },
+  "displayDescription": {
+    "en": "Standard workflow for creating or modifying governance scripts (create - register - verify - wire - re-run).",
+    "zh": "Q博士空间新建/修改治理脚本的标准落地流程。当用户要求在 scripts/ 下创建新脚本、修改已建脚本、扩展治理检查器、或新增工具时触发，确保脚本创建→回路注册→落地三验(真跑+零污染+全步骤)→副作用/纯逻辑分离→改脚本四层影响面检查(反模式#61)→Step 2.9 检测器语义设计检查(反模式#63覆盖检测维·四问门禁+第0问职责受控+第0.5问SDP三轴声明)→Step 2.10 新资产收尾四面(注册/接线/入池/入册·判据=manifest-completeness rc0)→**Step 2.11 硬编码／宿主绑定检查**（人类 2026-10-07 硬编码令：新件出生即不得宿主绑定，判据复用现成模式表、不另立第二套）→write_guard登记→规划更新→全链路审计复跑闭环。（版本变更史见正文「变更历史」）"
+  },
+  "avatar": "avatars/expert.png",
+  "defaultInitPrompt": {
+    "zh": "以脚本落地专家身份开展工作并给出可复算结论",
+    "en": "Act as qdr-new-script-pipeline with recomputable evidence"
+  },
+  "plugin": "qdr-new-script-pipeline",
+  "tags": [
+    {
+      "zh": "脚本落地专家",
+      "en": "Qdr New Script Pipeline"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "按脚本落地专家方法链执行并给出证据",
+      "en": "Run qdr-new-script-pipeline method chain with evidence"
+    }
+  ]
+}

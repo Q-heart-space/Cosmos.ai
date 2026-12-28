@@ -31,14 +31,30 @@
   "plugin": "qdr-deep-governance-planning",
   "quickPrompts": [
     {
-      "zh": "Q博士深度治理规划技能。当用户要求对自进化/治理/宪法/元安全话题做多轮深挖、从第一原理推导、产出可执行分解计划时触发。负责衔接 governance-deepening-protocol、qdr-meta-governance-review、task-retrospective，产出本体论对齐、元安全映射、竞品转化分析与治理行动分解计划。",
-      "en": "Governance Planner"
+      "zh": "对治理/宪法话题做多轮深挖并给出分解计划",
+      "en": "Deep-dive a governance/charter topic and produce a decomposed plan"
+    },
+    {
+      "zh": "从第一原理推导本方案的本体论对齐",
+      "en": "Derive ontological alignment for this plan from first principles"
+    },
+    {
+      "zh": "给出治理行动分解与竞品转化分析",
+      "en": "Produce governance action decomposition with competitor translation analysis"
     }
   ],
   "tags": [
     {
-      "zh": "深度治理规划专家",
-      "en": "Deep Governance Planning Expert"
+      "zh": "第一原理",
+      "en": "First Principles"
+    },
+    {
+      "zh": "治理规划",
+      "en": "Governance Planning"
+    },
+    {
+      "zh": "行动分解",
+      "en": "Task Decomposition"
     }
   ]
 }

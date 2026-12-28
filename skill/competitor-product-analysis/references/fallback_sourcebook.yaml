@@ -11,29 +11,29 @@ purpose: "降级路径·独立运行兜底"
 vendors:
   # 中国台湾
   - {name: Advantech,   cn: 研华,     url: "https://www.advantech.com/",       region: 中国台湾, lang: [en, zh-tw, zh-cn], note: "工业电脑龙头·DLT/TPC/MIC 系列"}
-  - {name: AAEON,       cn: 研扬,     url: "https://www.aaeon.com/",           region: 中国台湾, lang: [en, zh-tw], note: "研华子公司·BOXER/OMNI 系列"}
-  - {name: Vecow,       cn: 宸曜,     url: "https://www.vecow.com/",           region: 中国台湾, lang: [en, zh-tw], note: "EAC/ECS 系列·车载/轨交"}
+  - {name: AAEON,       cn: 研扬,     url: "https://www.aaeon.com/",           region: 中国台湾, lang: [en, zh-tw], note: "华硕集团（ASUSTeK）子公司·BOXER/OMNI 系列"}
+  - {name: Vecow,       cn: 超恩,     url: "https://www.vecow.com/",           region: 中国台湾, lang: [en, zh-tw], note: "EAC/ECS 系列·车载/轨交"}
   - {name: Neousys,     cn: 宸曜科技, url: "https://www.neousys-tech.com/",    region: 中国台湾, lang: [en, zh-tw], note: "NRU/Nuvo 系列·宽温加固"}
   - {name: Aetina,      cn: 安提国际, url: "https://www.aetina.com/",          region: 中国台湾, lang: [en, zh-tw], note: "AIB 系列·边缘 AI"}
   - {name: Axiomtek,    cn: 艾讯,     url: "https://www.axiomtek.com/",        region: 中国台湾, lang: [en, zh-tw], note: "eBOX/tBOX 系列"}
   - {name: ADLINK,      cn: 凌华,     url: "https://www.adlinktech.com/",      region: 中国台湾, lang: [en, zh-tw], note: "MXE/ROS 系列·边缘计算"}
-  - {name: Winmate,     cn: 宸鸿,     url: "https://www.winmate.com/",         region: 中国台湾, lang: [en, zh-tw], note: "海事/军用加固显示器"}
+  - {name: Winmate,     cn: 融程电讯, url: "https://www.winmate.com/",         region: 中国台湾, lang: [en, zh-tw], note: "海事/军用加固显示器"}
   - {name: Moxa,        cn: 四零四,   url: "https://www.moxa.com/",            region: 中国台湾, lang: [en, zh-tw], note: "工控网络·海事认证（Moxa 判例来源）"}
   - {name: IEI,         cn: 威强,     url: "https://www.ieiworld.com/",        region: 中国台湾, lang: [en, zh-tw], note: "嵌入式主板/工控机"}
   - {name: Portwell,    cn: 瑞传,     url: "https://www.portwell.com.tw/",     region: 中国台湾, lang: [en, zh-tw], note: "嵌入式计算"}
   # 中国大陆
-  - {name: JWIPC,       cn: 杰微,     url: "https://www.jwipc.com/",           region: 中国大陆, lang: [en, zh-cn], note: "JEA/E618S 系列"}
+  - {name: JWIPC,       cn: 智微智能, url: "https://www.jwipc.com/",           region: 中国大陆, lang: [en, zh-cn], note: "JEA/E618S 系列"}
   - {name: NORCO,       cn: 华北工控, url: "https://www.norco.com.cn/",        region: 中国大陆, lang: [zh-cn],    note: "SOMB 系列·国产化"}
   - {name: EVOC,        cn: 研祥,     url: "https://www.evoc.cn/",             region: 中国大陆, lang: [zh-cn, en], note: "工控机国产龙头"}
   - {name: Yanhua,      cn: 研华中国, url: "https://www.advantech.cn/",        region: 中国大陆, lang: [zh-cn],    note: "研华中国站"}
-  - {name: Anrecson,    cn: 安睿信,   url: "https://www.anrecson.com/",        region: 中国大陆, lang: [zh-cn],    note: "加固笔记本/工控"}
-  - {name: Sinovo,      cn: 信步,     url: "https://www.seavo.com/",           region: 中国大陆, lang: [zh-cn],    note: "嵌入式主板"}
+  - {name: Anrecson,    cn: 安立信,   url: "https://www.anrecson.com/",        region: 中国大陆, lang: [zh-cn],    note: "加固笔记本/工控"}
+  - {name: Seavo,       cn: 信步,     url: "https://www.seavo.com/",           region: 中国大陆, lang: [zh-cn],    note: "嵌入式主板"}
   # 德国
-  - {name: Kontron,     cn: ~,        url: "https://www.kontron.com/",         region: 德国,     lang: [en, de],    note: "嵌入式/海事 COTS"}
-  - {name: Congatec,    cn: ~,        url: "https://www.congatec.com/",        region: 德国,     lang: [en, de],    note: "COM Express 模块"}
-  - {name: MEN Mikro,   cn: ~,        url: "https://www.men.de/",              region: 德国,     lang: [en, de],    note: "铁路/海事加固"}
+  - {name: Kontron,     cn: 控创,     url: "https://www.kontron.com/",         region: 德国,     lang: [en, de],    note: "嵌入式/海事 COTS"}
+  - {name: Congatec,    cn: 康佳特,   url: "https://www.congatec.com/",        region: 德国,     lang: [en, de],    note: "COM Express 模块"}
+  - {name: MEN Mikro,   cn: ~,        url: "https://www.men.de/",              region: 德国,     lang: [en, de],    note: "铁路/海事加固（MEN Mikro Elektronik·属 duagon 集团）"}
   # 美国
-  - {name: Crystal Group, cn: ~,      url: "https://www.crystalrugged.com/",   region: 美国,     lang: [en],        note: "军工/海事加固server"}
+  - {name: Crystal Group, cn: ~,      url: "https://www.crystalrugged.com/",   region: 美国,     lang: [en],        note: "军工/海事加固 server（Crystal Group, Inc.·爱荷华）"}
   - {name: Mercury Systems, cn: ~,    url: "https://www.mrcy.com/",            region: 美国,     lang: [en],        note: "国防嵌入式计算"}
   - {name: Dell Rugged, cn: ~,        url: "https://www.dell.com/en-us/dt/rugged/", region: 美国, lang: [en],       note: "加固笔记本/平板"}
 

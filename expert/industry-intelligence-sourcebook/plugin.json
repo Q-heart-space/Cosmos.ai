@@ -27,14 +27,30 @@
   "plugin": "industry-intelligence-sourcebook",
   "tags": [
     {
-      "en": "Industry Intelligence Sourcebook",
-      "zh": "行业情报分析师"
+      "zh": "竞品清单",
+      "en": "Competitor Directory"
+    },
+    {
+      "zh": "行业情报",
+      "en": "Industry Intelligence"
+    },
+    {
+      "zh": "信源分级",
+      "en": "Source Grading"
     }
   ],
   "quickPrompts": [
     {
-      "en": "Industry Intelligence Sourcebook",
-      "zh": "行业情报源手册（知识型技能·无用户触发词·供自动化任务和跨项目复用）——提供经验证的竞品公司/展会/标准组织/官渠/媒体分层清单。支持IPC、海事、AI智能体等"
+      "zh": "给出工控/海事/AI 智能体行业的竞品与展会分层清单",
+      "en": "Provide graded competitor and expo lists for IPC/maritime/AI-agent industries"
+    },
+    {
+      "zh": "按信源分级核验这份情报清单",
+      "en": "Verify this intel list with source grading"
+    },
+    {
+      "zh": "为本次竞品分析匹配合适的官渠与媒体信源",
+      "en": "Match official and media sources for this competitive analysis"
     }
   ],
   "defaultInitPrompt": {

@@ -27,14 +27,30 @@
   "plugin": "decision-expert",
   "tags": [
     {
-      "en": "Decision Expert",
-      "zh": "决策专家"
+      "zh": "决策资产",
+      "en": "Decision Assets"
+    },
+    {
+      "zh": "证据链",
+      "en": "Evidence Chain"
+    },
+    {
+      "zh": "回测通道",
+      "en": "Backtest Channel"
     }
   ],
   "quickPrompts": [
     {
-      "en": "Decision Expert",
-      "zh": "决策专家（决策单元治理形态）——把「重大决策」从口头判断变成**可复算的决策资产**：按宪法自陈的三元组（决策依据＋替代方案评估＋验收标准）× 证据链 × 带宽"
+      "zh": "把这项重大决策按决策六问立项为决策资产",
+      "en": "Turn this major decision into a decision asset via the six decision questions"
+    },
+    {
+      "zh": "用回测通道扫描存量裁决件",
+      "en": "Backtest legacy rulings with the backtest channel"
+    },
+    {
+      "zh": "给出本决策的证据链与授权链核对结果",
+      "en": "Verify the evidence chain and authorization chain for this decision"
     }
   ],
   "defaultInitPrompt": {

@@ -1,0 +1,7 @@
+{
+  "name": "qdr-intent-route",
+  "version": "1.0.3",
+  "description": "Q博士 跨宿主意图识别（WorkBuddy 侧 UserPromptSubmit hook）——命中 Q博士 触发词的输入自动注入治理链路路由提示，并留可复算回执。",
+  "author": "Q博士（B机 从核派生生成）",
+  "hooks": "hooks/hooks.json"
+}

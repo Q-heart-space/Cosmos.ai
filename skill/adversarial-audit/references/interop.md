@@ -21,7 +21,7 @@
 | governance-deepening-protocol | Step 5 深挖 | L1-L4停挖标准 |
 | constitution-steward | Step 5 涉宪法 | L1-L4安全施工 |
 | nine-dimension-interrogation | Step 6 收尾 | 维9三表格式 |
-| critical_absorption_check | Step 5 外部方案 | 五层门禁 |
+| critical-absorption-check | Step 5 外部方案 | 五层门禁 |
 | task-retrospective | 完成后 | 模板M维修维度验收 |
 | 决策OS规范 | Step 5 路由 | T0-T5授权判定 |
 | register_meta | Step 7 | META注册全链路 |

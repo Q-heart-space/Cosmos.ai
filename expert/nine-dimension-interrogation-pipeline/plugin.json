@@ -1,0 +1,44 @@
+{
+  "name": "nine-dimension-interrogation-pipeline",
+  "version": "9.2.0-ext",
+  "description": "九维递进追问法（维0-维8，维8含8a递归自审+8b修复验证双子维，共9编号维度，非十维）—从基线→审计→根因→修复→元认知→升维→跨空间→时间→递归自审→修复验证。与递归闭环+七进化回路形成诊断→执行→固化完整链。⚠️勿与 复盘引擎 模板L「十维审核」(规则（AO类）：形式/内容/结构/关联/概念/版本/可验证/意图/同源/反身性)混淆——那是防漏清单，本技能是找根因的追问管道。",
+  "author": {
+    "name": "Q博士 / Dr.Q",
+    "email": "qdoctor@local"
+  },
+  "agents": [
+    "./agents/nine-dimension-interrogation-pipeline.md"
+  ],
+  "expertType": "agent",
+  "agentName": "nine-dimension-interrogation-pipeline",
+  "displayName": {
+    "en": "Nine Dimension Interrogation Pipeline",
+    "zh": "根因追问专家"
+  },
+  "profession": {
+    "en": "Nine Dimension Interrogation Pipeline",
+    "zh": "根因追问专家"
+  },
+  "displayDescription": {
+    "en": "Nine-dimension interrogation pipeline - a step-by-step questioning method from baseline to root cause, fix, reflection, escalation, cross-space view, time, and recursive self-review.",
+    "zh": "九维递进追问法（维0-维8，维8含8a递归自审+8b修复验证双子维，共9编号维度，非十维）—从基线→审计→根因→修复→元认知→升维→跨空间→时间→递归自审→修复验证。与递归闭环+七进化回路形成诊断→执行→固化完整链。⚠️勿与 复盘引擎 模板L「十维审核」(规则（AO类）：形式/内容/结构/关联/概念/版本/可验证/意图/同源/反身性)混淆——那是防漏清单，本技能是找根因的追问管道。"
+  },
+  "avatar": "avatars/expert.png",
+  "defaultInitPrompt": {
+    "zh": "以根因追问专家身份开展工作并给出可复算结论",
+    "en": "Act as nine-dimension-interrogation-pipeline with recomputable evidence"
+  },
+  "plugin": "nine-dimension-interrogation-pipeline",
+  "tags": [
+    {
+      "zh": "根因追问专家",
+      "en": "Nine Dimension Interrogation Pipeline"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "按根因追问专家方法链执行并给出证据",
+      "en": "Run nine-dimension-interrogation-pipeline method chain with evidence"
+    }
+  ]
+}

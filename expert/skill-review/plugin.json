@@ -1,0 +1,44 @@
+{
+  "name": "skill-review",
+  "version": "1.3.0-ext",
+  "description": "技能质量审阅 v1.3.0——对业务技能包（SKILL.md+references+scripts）标准化审阅：先归因边界（技能/系统/数据/使用），再走 （能力边界：只审技能包结构与质量（SKILL.md+references+scripts），只审不改；不审执行结果、不审报告自洽、不判方法论是否成立。）",
+  "author": {
+    "name": "Q博士 / Dr.Q",
+    "email": "qdoctor@local"
+  },
+  "agents": [
+    "./agents/skill-review.md"
+  ],
+  "expertType": "agent",
+  "agentName": "skill-review",
+  "displayName": {
+    "en": "Skill Review",
+    "zh": "技能审阅专家"
+  },
+  "profession": {
+    "en": "Skill Review",
+    "zh": "技能审阅专家"
+  },
+  "displayDescription": {
+    "en": "Skill quality review - reviews a business skill package (SKILL.md + references + scripts): attribute boundaries first, then review structure and quality without editing.",
+    "zh": "技能质量审阅 v1.3.0——对业务技能包（SKILL.md+references+scripts）标准化审阅：先归因边界（技能/系统/数据/使用），再走 （能力边界：只审技能包结构与质量（SKILL.md+references+scripts），只审不改；不审执行结果、不审报告自洽、不判方法论是否成立。）"
+  },
+  "avatar": "avatars/expert.png",
+  "defaultInitPrompt": {
+    "zh": "以技能审阅专家身份开展工作并给出可复算结论",
+    "en": "Act as skill-review with recomputable evidence"
+  },
+  "plugin": "skill-review",
+  "tags": [
+    {
+      "zh": "技能审阅专家",
+      "en": "Skill Review"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "按技能审阅专家方法链执行并给出证据",
+      "en": "Run skill-review method chain with evidence"
+    }
+  ]
+}

@@ -12,7 +12,9 @@ command = "${PYTHON}"
 # 用户不需要为单次 MCP 故障重启整个 Codex。
 args = ["${QDR_ROOT}/scripts/qdr_mcp_server.py", "--supervise"]
 # 运行时动态透传 Codex 会话绑定材料；不得把会话值写死进配置。
-env_vars = ["CODEX_SESSION_ID", "CODEX_THREAD_ID", "CODEX_TASK_WORKSPACE_VERIFYING_IDENTITY"]
+# QDR_CREDENTIAL_FILE 仅允许业务执行体读取宿主已授权的**凭证文件路径**，不是密钥，
+# 也不构成 Codex 会话身份验真；未配置它时业务执行必须具名拒绝而不能猜路径。
+env_vars = ["CODEX_SESSION_ID", "CODEX_THREAD_ID", "CODEX_TASK_WORKSPACE_VERIFYING_IDENTITY", "QDR_CREDENTIAL_FILE"]
 startup_timeout_sec = 30
 
 [mcp_servers.qdr.env]
@@ -21,3 +23,5 @@ PYTHONIOENCODING = "utf-8"
 QDR_ROOT = "${QDR_ROOT}"
 QDR_HOME = "${QDR_ROOT}"
 QDR_CALLER = "codex:mcp"
+# Codex 走本地五事实绑定，不使用宿主代理收据；显式声明键避免继承其他宿主默认值。
+QDR_MCP_HOST_KEY = "Codex MCP"

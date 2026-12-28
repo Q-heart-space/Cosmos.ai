@@ -2,7 +2,7 @@
 name: ai-drift-guard
 description: "AI-Drift-Guard / AI跑偏守卫：分层协议。Tier A 信号（S5/S4/S9）给出可被宿主强制执行、dispatch 前真拒绝的规范契约；Tier C 信号（S1/S2/S3/S6/S7/S8/S10）为提示词层自检。抑制过度工程化、格式蔓延、范围膨胀与未验证的修复。平台中立——不绑定任何 AI 平台。分层依据见 references/first-principles.md。**能力边界**：仅 **Tier A 信号**（S5/S4/S9）可由宿主强制拒绝（缺该缝时动作不会发生）；**Tier C 信号**只写入上下文，**不保证被读或被采纳**；本协议**不识别**未枚举的跑偏形态，也**不替代**宿主原生守卫与人工裁决。"
 circuit: ⑦自审
-version: 1.5.0-ext
+version: 1.5.1-ext
 agent_created: true
 creator: Q博士
 tags: [guard, anti-drift, over-engineering, quality, self-check, bilingual, platform-neutral]
@@ -93,7 +93,7 @@ decision := { kind: 'allow' }
 
 ### A.2 会话扫描台账（scan ledger）
 
-- 每个会话维护一个集合：**已记录过关联扫描的 basename**。
+- 每个会话维护一个集合：**已做过依赖检查的 basename**。
 - **不跨会话持久化**——它是"这一轮有没有先看过依赖"的记录，不是长期知识。
 - 记录动作发生在 A.3 第 1 步。
 

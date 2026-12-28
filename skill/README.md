@@ -64,6 +64,8 @@
 |:--|:--|
 | [`write-report/`](write-report/) | 🎯 **研究报告方法论** —— 🅑 结构设计 → 研究 → 大纲 → 分章 → 数据核查 → 终稿 |
 | [`report-desensitize/`](report-desensitize/) | 🎯 **脱敏** —— 🅑 把内部完整版转成可对外分享的版本（🅑 自动识别 ＋ 分级） |
+| [`report-verify/`](report-verify/) | 🎯 **格式校验** —— 🅑 内容定稿后、构建 PDF 前跑一遍：排版／品牌色／锚点／图表编号／分隔符（🅑 不查内容逻辑，那归 `report-content-coherence`） |
+| [`industry-solution-studio/`](industry-solution-studio/) | 🎯 **行业解决方案生产** —— 🅑 内部决策版（十章）＋ 对外售前版 ＋ 29 项内容自检／四层门禁（🅑 不写研究报告） |
 
 ## 七、🎯 护栏 —— 🅑 AI 别跑偏
 

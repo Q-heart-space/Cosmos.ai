@@ -115,10 +115,10 @@
 
 | 链条 | 上游 | 下游 | 失败策略 |
 |:--|:--|:--|:--|
-| **渠道→报告** | `channel-analysis`（渠道数据刷新） | `apq-data-pipeline` → `report-iteration-steward` | 渠道数据刷新失败 → 不启动报告重建，告警"数据过期" |
+| **渠道→报告** | `channel-analysis`（渠道数据刷新） | `product-data-pipeline` → `report-iteration-steward` | 渠道数据刷新失败 → 不启动报告重建，告警"数据过期" |
 | **报告→推送** | `apq-report-deliver`（PDF 构建） | `wecom-push`（企微推送） | PDF 构建失败 → 不推送，告警"构建失败" |
 | **四元组** | 周度复盘（产出新铁律） | 记忆巡检（消费 handoff）→ 记忆修复 → 流程日记 | 任一环节失败 → handoff 标记 broken，下个周期重试 |
-| **数据中枢** | ERP/CRM 缓存刷新 | `apq-data-pipeline` 清洗 | 缓存刷新失败 → pipeline 使用过期数据 + 标注"数据新鲜度风险" |
+| **数据中枢** | ERP/CRM 缓存刷新 | `product-data-pipeline` 清洗 | 缓存刷新失败 → pipeline 使用过期数据 + 标注"数据新鲜度风险" |
 | **记忆巡检** | `memory-self-healing`（生成 report.json） | `memory-management --from-report`（消费修复） | report 缺失 → 先跑巡检，再修复 |
 
 #### 14.3 依赖链执行协议
@@ -167,7 +167,7 @@
   "dependency_graph": {
     "chain_1": {
       "name": "渠道→报告→推送",
-      "tasks": ["channel-analysis", "apq-data-pipeline", "report-iteration-steward", "wecom-push"],
+      "tasks": ["channel-analysis", "product-data-pipeline", "report-iteration-steward", "wecom-push"],
       "last_full_run": "2026-07-04T12:00:00",
       "status": "healthy",
       "broken_at": null

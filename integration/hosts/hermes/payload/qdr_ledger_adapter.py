@@ -1,7 +1,14 @@
 #!/usr/bin/env python3
+# > **版本**：v1.1 | **类型**：🛠️ | **日期**：2026-09-21 | **状态**：活跃
+# > **Role**: 适配
+# > **用途**：宿主账本适配器（环境感知） | **Scope**: cross-space（宿主接入产物）
+# > 🆕 2026-11-09 对外化：原头部字段为**内部治理术语**（命中 `publish_external` 的 EXTDOC 面「内部体裁标记」判据）⇒ 已改为通用「用途」。
+# > 🅑 注：本行**刻意不复写该术语**——判据按**字面出现**计次，不辨「是声明还是使用」（本轮实证：我的解释性注释一度让它继续命中）。
 # > **用途**：**Hermes → Q博士 台账的 payload 适配器**——把 Hermes shell hook 的 stdin JSON 翻译成
 # >   `ledger_userprompt_hook.py` 认的 `UserPromptSubmit` 载荷，并把"抽不到 prompt"变成**可见**而非静默空转。
-# > **盲区**：①Hermes 的 `pre_llm_call` payload **无顶层 `prompt`**（本适配器按链式抽取·抽不到则写诊断并**不**调台账）
+# > **依赖**：`<QDR_ROOT>/scripts/ledger_userprompt_hook.py`（核心·平台中立）· `QDR_ROOT` 环境变量
+# > **Consumed by**: `$HERMES_HOME/config.yaml` 的 `hooks.pre_llm_call[].command`
+# > **Limitations**: ①Hermes 的 `pre_llm_call` payload **无顶层 `prompt`**（本适配器按链式抽取·抽不到则写诊断并**不**调台账）
 # >   ②事件名是**平台语义**：`pre_llm_call`＝每轮用户提示词·**不是** `pre_command`（后者仅 CLI 斜杠命令）
 # >   ③不读原文入库（只把原文交给台账脚本·台账自身只存 sha256 与长度）
 # > **变更**：v1.0→v1.1 🛑 **合成测试载荷冒充真实用户流量（source_kind 硬编码 "user"）**（2026-09-21·B 机实测驱动·T-3-1883）——【缺口·实测】`source_kind` 原**硬编码** `"user"`，而 Hermes 自带的 `hermes hooks test` / `doctor` 经 `agent/shell_hooks.py:590 run_once()` **走生产路径**投递**合成载荷**（逐字取证 `hermes_cli/hooks.py:109,113,117,120,122,126`：`session_id="test-session"`·`task_id="test-task"`·`tool_call_id="test-call"`·内置 `user_message="What is the weather?"`）⇒ **从 wire 上看不出与真实轮的差别**，于是自测流量被记成"人类提示词"：本机 5 条 hermes 事件里 3 条即此类（prompt 恒 20 字符·sha 恒 `49c64f94c9fe5d32…`·`turn_id` 空·`identity_quality=degraded`），若据此判断"Hermes hook 已在用"＝**近似量冒充真实量**同族。【修法】新增 `_is_synthetic()`（标志**取自宿主自身实现**·非我方猜测：`test-*` 标识族 + 显式 `synthetic: true`），`source_kind` 如实落 `synthetic`/`user`；`--self-test` 补 4 例（3 真合成 + 1 反例）。【验证】实跑 `hermes hooks test pre_llm_call` → 新事件 `source_kind="synthetic"`。｜原变更：v1.0 首建（2026-09-21·B 机源码实测）——Hermes 支持 `hooks:`（39 事件·`agent/shell_hooks.py`），
@@ -15,6 +22,10 @@ import os
 import subprocess
 import sys
 from pathlib import Path
+
+# 🆕 2026-11-03（黑框根治·对齐 B 机 `8c5efe873` / main 仓 `winhide` 口径）：宿主 GUI 无可见控制台时，
+#   控制台子进程会新分配**可见**控制台（Windows Terminal 黑窗）。统一补 CREATE_NO_WINDOW。
+_NO_WIN = getattr(subprocess, "CREATE_NO_WINDOW", 0) if sys.platform == "win32" else 0
 
 # 🛑 v1.0.1 修复（2026-09-21·自测当场崩）：Windows 默认控制台为 GBK ⇒ 打印 emoji/中文会
 #   `UnicodeEncodeError` 直接终止进程（本仓历史同族坑·判例：mojibake/编码腐败）。Hermes 可能以
@@ -208,7 +219,7 @@ def main():
         child_env.setdefault("PYTHONUTF8", "1")
         child_env.setdefault("PYTHONIOENCODING", "utf-8")
         p = subprocess.run([sys.executable, ledger, "--host", args.host], input=out.encode("utf-8"),
-                           capture_output=True, timeout=25, env=child_env)
+                           capture_output=True, timeout=25, env=child_env, creationflags=_NO_WIN)
         if p.returncode != 0:
             write_diag({"ts": __import__("datetime").datetime.now().isoformat(), "stage": "run",
                         "rc": p.returncode, "stderr": p.stderr.decode("utf-8", "replace")[:300]})

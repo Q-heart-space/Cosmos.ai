@@ -18,7 +18,8 @@ Validated, transferable **methodology assets** — for people who want to learn 
 ```
 methodology/
 ├── README.md
-└── case/          # 实战案例 · case studies（场景 → 问题 → 做法 → 结果 → 可迁移点）
+├── case/          # 实战案例 · case studies（场景 → 问题 → 做法 → 结果 → 可迁移点）
+└── fde-onboarding-skeleton/   # FDE 接入五章骨架（知识型）
 ```
 
 ## 收录判据 / Inclusion criteria

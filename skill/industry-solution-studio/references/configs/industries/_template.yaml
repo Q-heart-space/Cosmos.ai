@@ -1,0 +1,18 @@
+# 新行业接入模板 v2.0 —— 复制改 6 字段，零代码
+# 禁入词不在此配置：统一放 configs/lexicon.yaml（避免 N² 列举）
+
+id: your_industry_id
+name: 你的行业名
+family: your_family_id          # 所属族（见 lexicon.yaml 的 families）
+detect:
+  - "APQ-IPC-YOURCODE"
+  - "你的行业名行业解决方案"
+required:
+  glossary: "## 术语与缩写"
+  appendix_index: "📎 附录索引"
+  min_appendix: 6
+tiers: [T1, T2, T3]
+terms: [IPC, aDoor]
+metrics:
+  unit: 万元
+  period: "2025-2026"

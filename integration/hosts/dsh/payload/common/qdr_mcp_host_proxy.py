@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 # > **版本**：v1.2 | **类型**：🔌 | **日期**：2026-10-17 | **状态**：活跃
-# > **职责**：跨宿主 QDR MCP stdio 适配器（协议转发 + 参数化绑定收据注入）
+# > **Role**: 跨宿主 QDR MCP stdio 适配器（协议转发 + 参数化绑定收据注入）
 # > **边界**：不实现 Q博士业务逻辑、不签发加密身份凭证、不扩大工具/授权面。
 # > **变更**：v1.1→v1.2（DSH 宿主会话绑定验证闭环）：tools/call 注入稳定会话句柄
 # >   `session_id`，使 `call_context_state=CALL_CONTEXT_BOUND`（仅回执关联·非宿主身份）。
 # > **变更**：v1.0→v1.1 🆕 2026-10-12（跨宿主 **JSON-RPC 通知被当成请求 ⇒ 整条桥永久卡死**）——`exchange()` 对**每一条**输入都无条件 `child.stdout.readline()` 等回包；而 `notifications/initialized` 按 MCP 规范**没有回包** ⇒ 单线程主循环卡在 readline，**宿主后续请求再不进子进程**。官方 DSH 侧表现为 `mcp-client(qdr): connection attempt failed: SdkError: Request timed out`（SDK `DEFAULT_REQUEST_TIMEOUT_MSEC=6e4`）⇒ `connectedAt` 永不置位 ⇒ 之后每次资源/工具调用报 `mcp-client(qdr): server is disconnected`。**通知 → 只转发不回读**；请求 → 跳过服务端主动消息直到 `id` 匹配。同一缺陷**同时影响 DSH／WorkBuddy／Hermes 三宿主**（三者的 MCP 客户端都会发该通知）。
-# > **被依赖**：dsh/qdr_mcp_proxy.py · workbuddy/qdr_mcp_proxy.py · hermes/qdr_mcp_proxy.py（三件薄适配器只提供身份，协议面唯一实现在此）。
+# > **Consumed by**: dsh/qdr_mcp_proxy.py · workbuddy/qdr_mcp_proxy.py · hermes/qdr_mcp_proxy.py（三件薄适配器只提供身份，协议面唯一实现在此）。
 """Shared MCP stdio host adapter.
 
 Every host-specific launcher supplies identity through environment variables;

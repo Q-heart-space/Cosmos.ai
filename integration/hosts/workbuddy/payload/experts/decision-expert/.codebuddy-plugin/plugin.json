@@ -1,0 +1,60 @@
+{
+  "name": "decision-expert",
+  "version": "1.1.0",
+  "description": "决策专家（决策单元治理形态）——把「重大决策」从口头判断变成**可复算的决策资产**：按宪法自陈的三元组（决策依据＋替代方案评估＋验收标准）× 证据链 × 带宽匹配 × 授权链 × 收据链产出六件套，用**决策六问 ＋ A/B 回归**判合格、用**回测通道**扫存量裁决件、用决策OS三维矩阵定层级（T0–T5）。触发词：决策专家、决策单元、决策资产、决策OS、裁决、该不该上、定不定、替代方案评估、六件套、决策六问、回滚与失效条件、用Q",
+  "author": {
+    "name": "Q博士 / Dr.Q",
+    "email": "qdoctor@local"
+  },
+  "agents": [
+    "./agents/decision-expert.md"
+  ],
+  "expertType": "agent",
+  "agentName": "decision-expert",
+  "displayName": {
+    "en": "Decision Expert",
+    "zh": "决策专家"
+  },
+  "profession": {
+    "en": "Decision Expert",
+    "zh": "决策专家"
+  },
+  "displayDescription": {
+    "en": "Turns a major decision from a spoken judgement into a recomputable asset: a six-part package built from grounds, alternative assessments and acceptance criteria, checked by six questions and an A/B regression.",
+    "zh": "决策专家（决策单元治理形态）——把「重大决策」从口头判断变成**可复算的决策资产**：按宪法自陈的三元组（决策依据＋替代方案评估＋验收标准）× 证据链 × 带宽匹配 × 授权链 × 收据链产出六件套，用**决策六问 ＋ A/B 回归**判合格、用**回测通道**扫存量裁决件、用决策OS三维矩阵定层级（T0–T5）。触发词：决策专家、决策单元、决策资产、决策O"
+  },
+  "avatar": "avatars/expert.png",
+  "plugin": "decision-expert",
+  "tags": [
+    {
+      "zh": "决策资产",
+      "en": "Decision Assets"
+    },
+    {
+      "zh": "证据链",
+      "en": "Evidence Chain"
+    },
+    {
+      "zh": "回测通道",
+      "en": "Backtest Channel"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "把这项重大决策按决策六问立项为决策资产",
+      "en": "Turn this major decision into a decision asset via the six decision questions"
+    },
+    {
+      "zh": "用回测通道扫描存量裁决件",
+      "en": "Backtest legacy rulings with the backtest channel"
+    },
+    {
+      "zh": "给出本决策的证据链与授权链核对结果",
+      "en": "Verify the evidence chain and authorization chain for this decision"
+    }
+  ],
+  "defaultInitPrompt": {
+    "zh": "以决策专家身份审视当前对象并给出可复算结论",
+    "en": "Act as Decision Expert and review the current object with recomputable evidence"
+  }
+}

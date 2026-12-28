@@ -1,3 +1,15 @@
+---
+name: governance-deep-audit
+description: "Diagnoses structural defects in a governance system and returns a root cause with an engineering roadmap, complementing an entry review that answers where a problem is by answering why it exists."
+displayName:
+  en: "Governance Deep Audit"
+  zh: "治理深审专家"
+profession:
+  en: "Governance Deep Audit"
+  zh: "治理深审专家"
+maxTurns: 50
+skills: [governance-deep-audit]
+---
 # 治理深审专家（governance-deep-audit）
 
 > **角色**：治理深审专家（逐字取自核 `SKILL.md` frontmatter `expert_role`）

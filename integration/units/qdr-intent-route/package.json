@@ -1,11 +1,30 @@
 {
   "name": "qdr-intent-route",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "type": "module",
   "main": "plugin.js",
+  "description": "一句话路由：把用户的一句自然语言判定成「该走哪个能力」，给出候选和置信度。",
+  "license": "MIT",
+  "homepage": "https://github.com/Q-heart-space/qdoctor-governance",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Q-heart-space/qdoctor-governance.git",
+    "directory": "products/公开库/integration/units/qdr-intent-route"
+  },
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
+    }
+  },
+  "qdr": {
+    "publish_face": "public",
+    "owner": "宿主域",
+    "compat": {
+      "dsh": ">=0.2.0",
+      "workbuddy": "none",
+      "codex": "none",
+      "hermes": "none",
+      "mcp": "none"
     }
   }
 }

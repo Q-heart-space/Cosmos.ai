@@ -12,7 +12,7 @@ implementation). Divergence between the two is a bug.
 """
 # > **版本**：v1.1 | **类型**：🧪 | **日期**：2026-09-17 | **状态**：活跃
 # > **依赖**：—
-# > **被依赖**：ai-drift-guard SKILL.md A.4 (S5)
+# > **Consumed by**: ai-drift-guard SKILL.md A.4 (S5)
 # > **变更**：v1.1 修复 URL 盲区——注释判定前先中和 `://`，否则任何含 https:// 的行被整行跳过
 import re
 import sys

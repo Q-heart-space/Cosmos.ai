@@ -1,0 +1,60 @@
+{
+  "name": "qdr-meta-governance-review",
+  "version": "1.1.0",
+  "description": "Meta-governance review expert: the entry gate of the Q-Bot decision OS, reviewing major decisions across the six dimensions of the decision OS.",
+  "author": {
+    "name": "Q博士 / Dr.Q",
+    "email": "qdoctor@local"
+  },
+  "agents": [
+    "./agents/qdr-meta-governance-review.md"
+  ],
+  "expertType": "agent",
+  "agentName": "qdr-meta-governance-review",
+  "displayName": {
+    "en": "Meta-Governance Review Expert",
+    "zh": "元治理审视专家"
+  },
+  "profession": {
+    "en": "Meta-Governance Reviewer",
+    "zh": "元治理审视专家"
+  },
+  "displayDescription": {
+    "zh": "决策OS入口门禁：对重大决策按六维过审与七维审计，含原点复盘与系统审视，防止方向走偏与自欺。",
+    "en": "Meta-governance review expert: the entry gate of the Q-Bot decision OS, reviewing major decisions across the six dimensions of the decision OS."
+  },
+  "avatar": "avatars/expert.png",
+  "defaultInitPrompt": {
+    "zh": "以元治理审视专家身份审视当前对象并给出可复算结论",
+    "en": "Act as Meta-Governance Review Expert and review the current object with recomputable evidence"
+  },
+  "plugin": "qdr-meta-governance-review",
+  "quickPrompts": [
+    {
+      "zh": "对这项重大决策按决策OS六维过审",
+      "en": "Review this major decision through the six decision-OS dimensions"
+    },
+    {
+      "zh": "做一次原点复盘与系统审视",
+      "en": "Run an origin retrospective and system review"
+    },
+    {
+      "zh": "给出商业化分析与是否存在价值误判",
+      "en": "Assess commercialization analysis and value misjudgment"
+    }
+  ],
+  "tags": [
+    {
+      "zh": "决策OS",
+      "en": "Decision OS"
+    },
+    {
+      "zh": "六维过审",
+      "en": "Six-Dimension Review"
+    },
+    {
+      "zh": "原点复盘",
+      "en": "Origin Retrospective"
+    }
+  ]
+}

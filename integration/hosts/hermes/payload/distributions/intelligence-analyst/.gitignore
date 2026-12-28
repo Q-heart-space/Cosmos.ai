@@ -1,0 +1,18 @@
+# 🛑 凭据/用户数据**永不入库**（承平台文档 Step 3 硬排除表·此处取最小集）
+auth.json
+.env
+.env.EXAMPLE
+memories/
+sessions/
+logs/
+state.db*
+response_store.db*
+gateway.pid
+gateway_state.json
+processes.json
+cache/
+image_cache/
+audio_cache/
+checkpoints/
+backups/
+local/

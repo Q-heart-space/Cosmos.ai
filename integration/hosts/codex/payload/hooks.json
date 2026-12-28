@@ -1,0 +1,179 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "apply_patch|Edit|Write|mcp__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -NonInteractive -WindowStyle Hidden -ExecutionPolicy Bypass -Command \"[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new($false);$OutputEncoding=[System.Text.UTF8Encoding]::new($false);& \"\"${PYTHON}\" \"${QDR_ROOT}/scripts/codex_prewrite_hook.py\"\";exit $LASTEXITCODE\"",
+            "timeout": 30,
+            "statusMessage": "Q博士 写前门禁",
+            "command_argv": [
+              "${PYTHON}",
+              "${QDR_ROOT}/scripts/codex_prewrite_hook.py"
+            ]
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -NonInteractive -WindowStyle Hidden -ExecutionPolicy Bypass -Command \"[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new($false);$OutputEncoding=[System.Text.UTF8Encoding]::new($false);& \"\"${PYTHON}\" \"${QDR_ROOT}/scripts/ledger_userprompt_hook.py\" --host codex\";exit $LASTEXITCODE\"",
+            "timeout": 30,
+            "command_argv": [
+              "${PYTHON}",
+              "${QDR_ROOT}/scripts/ledger_userprompt_hook.py",
+              "--host",
+              "codex"
+            ]
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -NonInteractive -WindowStyle Hidden -ExecutionPolicy Bypass -Command \"[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new($false);$OutputEncoding=[System.Text.UTF8Encoding]::new($false);& \"\"${PYTHON}\" \"${QDR_ROOT}/scripts/ledger_context_inject_hook.py\"\";exit $LASTEXITCODE\"",
+            "timeout": 30,
+            "command_argv": [
+              "${PYTHON}",
+              "${QDR_ROOT}/scripts/ledger_context_inject_hook.py"
+            ]
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|apply_patch|mcp__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -NonInteractive -WindowStyle Hidden -ExecutionPolicy Bypass -Command \"[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new($false);$OutputEncoding=[System.Text.UTF8Encoding]::new($false);& \"\"${PYTHON}\" \"${QDR_ROOT}/scripts/hook_event_evidence.py\" --host codex --event PostToolUse\";exit $LASTEXITCODE\"",
+            "timeout": 20,
+            "statusMessage": "Q博士 事件证据",
+            "command_argv": [
+              "${PYTHON}",
+              "${QDR_ROOT}/scripts/hook_event_evidence.py",
+              "--host",
+              "codex",
+              "--event",
+              "PostToolUse"
+            ]
+          }
+        ]
+      }
+    ],
+    "PermissionRequest": [
+      {
+        "matcher": "Bash|apply_patch|mcp__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -NonInteractive -WindowStyle Hidden -ExecutionPolicy Bypass -Command \"[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new($false);$OutputEncoding=[System.Text.UTF8Encoding]::new($false);& \"\"${PYTHON}\" \"${QDR_ROOT}/scripts/hook_event_evidence.py\" --host codex --event PermissionRequest\";exit $LASTEXITCODE\"",
+            "timeout": 20,
+            "statusMessage": "Q博士 事件证据",
+            "command_argv": [
+              "${PYTHON}",
+              "${QDR_ROOT}/scripts/hook_event_evidence.py",
+              "--host",
+              "codex",
+              "--event",
+              "PermissionRequest"
+            ]
+          }
+        ]
+      }
+    ],
+    "PreCompact": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -NonInteractive -WindowStyle Hidden -ExecutionPolicy Bypass -Command \"[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new($false);$OutputEncoding=[System.Text.UTF8Encoding]::new($false);& \"\"${PYTHON}\" \"${QDR_ROOT}/scripts/hook_event_evidence.py\" --host codex --event PreCompact\";exit $LASTEXITCODE\"",
+            "timeout": 20,
+            "statusMessage": "Q博士 事件证据",
+            "command_argv": [
+              "${PYTHON}",
+              "${QDR_ROOT}/scripts/hook_event_evidence.py",
+              "--host",
+              "codex",
+              "--event",
+              "PreCompact"
+            ]
+          }
+        ]
+      }
+    ],
+    "PostCompact": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -NonInteractive -WindowStyle Hidden -ExecutionPolicy Bypass -Command \"[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new($false);$OutputEncoding=[System.Text.UTF8Encoding]::new($false);& \"\"${PYTHON}\" \"${QDR_ROOT}/scripts/hook_event_evidence.py\" --host codex --event PostCompact\";exit $LASTEXITCODE\"",
+            "timeout": 20,
+            "statusMessage": "Q博士 事件证据",
+            "command_argv": [
+              "${PYTHON}",
+              "${QDR_ROOT}/scripts/hook_event_evidence.py",
+              "--host",
+              "codex",
+              "--event",
+              "PostCompact"
+            ]
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -NonInteractive -WindowStyle Hidden -ExecutionPolicy Bypass -Command \"[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new($false);$OutputEncoding=[System.Text.UTF8Encoding]::new($false);& \"\"${PYTHON}\" \"${QDR_ROOT}/scripts/hook_event_evidence.py\" --host codex --event SubagentStart\";exit $LASTEXITCODE\"",
+            "timeout": 20,
+            "statusMessage": "Q博士 事件证据",
+            "command_argv": [
+              "${PYTHON}",
+              "${QDR_ROOT}/scripts/hook_event_evidence.py",
+              "--host",
+              "codex",
+              "--event",
+              "SubagentStart"
+            ]
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -NonInteractive -WindowStyle Hidden -ExecutionPolicy Bypass -Command \"[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new($false);$OutputEncoding=[System.Text.UTF8Encoding]::new($false);& \"\"${PYTHON}\" \"${QDR_ROOT}/scripts/hook_event_evidence.py\" --host codex --event SubagentStop\";exit $LASTEXITCODE\"",
+            "timeout": 20,
+            "statusMessage": "Q博士 事件证据",
+            "command_argv": [
+              "${PYTHON}",
+              "${QDR_ROOT}/scripts/hook_event_evidence.py",
+              "--host",
+              "codex",
+              "--event",
+              "SubagentStop"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

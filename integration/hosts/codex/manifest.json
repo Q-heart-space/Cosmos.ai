@@ -1,19 +1,25 @@
 {
  "_meta": {
   "platform": "codex",
-  "generated_by": "host_adapter_deploy.py v1.40 --bootstrap-gen",
-  "note": "使用者**尚未部署本套系统时**的落位清单（stdlib only·逐文件 sha256 校验）",
-  "files": 2
+  "config_dir": ".codex",
+  "generated_by": "host_adapter_deploy.py v1.73 --bootstrap-gen",
+  "note": "Codex hooks 需显式治理者脚本根；安装器 stdlib only·逐文件 sha256 校验",
+  "files": 3
  },
  "files": [
   {
+   "src": "hooks.json",
+   "sha256": "67685d9ab0ea83cb0f4fb6a9ecd41707e7a75b4d9c6a75d046105c1dbc5e909e",
+   "dst": "${PLATFORM_CONFIG_DIR}/hooks.json"
+  },
+  {
    "src": "mcp.toml.snippet",
-   "sha256": "b238f35c5ae42049073ea4279c069b3cb25952076171676c5681eb8981a57d50",
+   "sha256": "5681943f537357537b4529146720f5d75181ee5c72218c71ad3af1b205a55c84",
    "dst": "${PLATFORM_CONFIG_DIR}/mcp.toml.snippet"
   },
   {
    "src": "README.md",
-   "sha256": "e8fe0ec2a0561793de0f9fa49e7592162b5b7d164ba02459b981af95242978cb",
+   "sha256": "607ac859ee080f730e24a93ed6e8ebe0463fe6b8e044b7b875b4cb4f9d3f51de",
    "dst": "${PLATFORM_CONFIG_DIR}/README.md"
   }
  ]

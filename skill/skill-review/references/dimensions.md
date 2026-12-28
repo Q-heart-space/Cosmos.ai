@@ -1,7 +1,7 @@
 # 技能审阅维度清单（references/dimensions.md·审2 D1-D8 + 审1 G1-G6 + 特殊维度）
 
 > 用途：Step 1 双视角审阅的详细判定标准。每条含「查什么 / 怎么查 / 判定标准 / 常见反模式」。
-> 来源：三样本实践（apq-platform-content / apq-marketing-copy / fae-knowledge-base）并集 + 官方 skill 规范 + Q博士 反模式库。
+> 来源：三样本实践（platform-content-copy / product-marketing-copy / fae-knowledge-base）并集 + 官方 skill 规范 + Q博士 反模式库。
 
 ## 前置 · 两层坐标系（Step 0 归因用 · 不可混用）
 

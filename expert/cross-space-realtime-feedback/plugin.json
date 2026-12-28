@@ -27,14 +27,30 @@
   "plugin": "cross-space-realtime-feedback",
   "tags": [
     {
-      "en": "Cross Space Realtime Feedback",
-      "zh": "跨空间实时反哺专家"
+      "zh": "外部情报监测",
+      "en": "External Intel Monitoring"
+    },
+    {
+      "zh": "竞品分析",
+      "en": "Competitive Analysis"
+    },
+    {
+      "zh": "自反哺",
+      "en": "Self-Feedback Loop"
     }
   ],
   "quickPrompts": [
     {
-      "en": "Cross Space Realtime Feedback",
-      "zh": "Q博士 跨空间实时反哺技能——**以「竞品分析」为核心角度**，向外实时监测 GitHub 趋势 Agent 项目 / Karpathy 仓库 / arXiv "
+      "zh": "扫描外部公共空间的 Agent 趋势并给出竞品要点",
+      "en": "Scan external Agent trends and summarize competitive key points"
+    },
+    {
+      "zh": "把本轮会话要点反哺写回本地分析层",
+      "en": "Feed this session's key points back into the local analysis layer"
+    },
+    {
+      "zh": "对反哺产物跑八项安全审计",
+      "en": "Run the 8-item safety audit on feedback artifacts"
     }
   ],
   "defaultInitPrompt": {

@@ -1,0 +1,44 @@
+{
+  "name": "meta-audit-corrector",
+  "version": "3.20.0-ext",
+  "description": "When the user questions an ALREADY-PRODUCED audit/deliverable report (e.g. \"修正这个分析\", \"任务ID符合标准吗\", \"审计报告放哪了\", \"这个报告要同步相关文件吗\"), this skill runs a self-referential (meta) audit of that report — fixes task-ID non-compliance against 综合工作规划, relocates it to the project-mandated directory, syncs related files, and registers correction tasks. It does NOT run a fresh adversarial audit (use 对抗审查器 for that). 能力边界：只做「已产出报告」的自洽性核",
+  "author": {
+    "name": "Q博士 / Dr.Q",
+    "email": "qdoctor@local"
+  },
+  "agents": [
+    "./agents/meta-audit-corrector.md"
+  ],
+  "expertType": "agent",
+  "agentName": "meta-audit-corrector",
+  "displayName": {
+    "en": "Meta Audit Corrector",
+    "zh": "报告自洽专家"
+  },
+  "profession": {
+    "en": "Meta Audit Corrector",
+    "zh": "报告自洽专家"
+  },
+  "displayDescription": {
+    "en": "Meta-audit corrector - when the user questions an already-produced audit or deliverable, re-examine the audit's own reasoning and correct it.",
+    "zh": "When the user questions an ALREADY-PRODUCED audit/deliverable report (e.g. \"修正这个分析\", \"任务ID符合标准吗\", \"审计报告放哪了\", \"这个报告要同步相关文件吗\"), this skill runs a self-referential (meta) audit of that report — fixes task-ID non-compliance against 综合工作规划, relocates it to the project-mandated directory, syncs related files, and registers correction tasks. It does NOT run a fresh adversarial audit (use 对抗审查器 for that). 能力边界：只做「已产出报告」的自洽性核"
+  },
+  "avatar": "avatars/expert.png",
+  "defaultInitPrompt": {
+    "zh": "以报告自洽专家身份开展工作并给出可复算结论",
+    "en": "Act as meta-audit-corrector with recomputable evidence"
+  },
+  "plugin": "meta-audit-corrector",
+  "tags": [
+    {
+      "zh": "报告自洽专家",
+      "en": "Meta Audit Corrector"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "按报告自洽专家方法链执行并给出证据",
+      "en": "Run meta-audit-corrector method chain with evidence"
+    }
+  ]
+}

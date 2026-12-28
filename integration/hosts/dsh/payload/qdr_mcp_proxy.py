@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # > **版本**：v1.1 | **类型**：🔌 | **日期**：2026-11-06 | **状态**：活跃
-# > **职责**：DSH 宿主薄适配器；共享实现由自举器派生到本目录 common/qdr_mcp_host_proxy.py
+# > **Role**: DSH 宿主薄适配器；共享实现由自举器派生到本目录 common/qdr_mcp_host_proxy.py
 # > **边界**：只注入 DSH 宿主身份与绑定收据，不复制 QDR 业务逻辑或权限判定。
 """DSH launcher for the shared, parameterized QDR MCP proxy.
 

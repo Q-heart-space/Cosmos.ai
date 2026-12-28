@@ -1,0 +1,44 @@
+{
+  "name": "infrastructure-audit",
+  "version": "1.8.0-ext",
+  "description": "🆕 v1.8.0：查存量协议 Step 0-9 清单上提主体（判据在主体·好技能标准⑥）+ 详细拆至 references/br_cha_cunliang.md（参考可查⑦）·2026-09-16。 Q博士基础设施审计 v1.8.0 — 一句话触发全空间基础设施查询+取证验证。 自动分层：L1搜索(查重/影响扫描/全空间grep+语义) → 0结果自动升级L2取证(规则（AN类）·AB·AG协议)。 🆕 合并证据：evidence-gathering(取证纪律) + shared-core-gate(共享门禁) → 统一入口·自动升降。 🆕 v1.2：规则（BR类） 三步→查存量协议·补 Step 0 查任务主表 + 触发词扩展（提示存量债/判断专门窗口）·经验#35。 🆕 v1.4：八步→九步·补 Step 8 查管道体系（触发线·非默认接日治·出生定线）·2026-08-15 对抗式审计收敛。 🆕 v1.5：九步→十步·补 ",
+  "author": {
+    "name": "Q博士 / Dr.Q",
+    "email": "qdoctor@local"
+  },
+  "agents": [
+    "./agents/infrastructure-audit.md"
+  ],
+  "expertType": "agent",
+  "agentName": "infrastructure-audit",
+  "displayName": {
+    "en": "Infrastructure Audit",
+    "zh": "基础设施查证专家"
+  },
+  "profession": {
+    "en": "Infrastructure Audit",
+    "zh": "基础设施查证专家"
+  },
+  "displayDescription": {
+    "en": "Infrastructure audit - runs the stock-check protocol (steps 0-9) before building or changing capabilities, with criteria-first review.",
+    "zh": "🆕 v1.8.0：查存量协议 Step 0-9 清单上提主体（判据在主体·好技能标准⑥）+ 详细拆至 references/br_cha_cunliang.md（参考可查⑦）·2026-09-16。 Q博士基础设施审计 v1.8.0 — 一句话触发全空间基础设施查询+取证验证。 自动分层：L1搜索(查重/影响扫描/全空间grep+语义) → 0结果自动升级L2取证(规则（AN类）·AB·AG协议)。 🆕 合并证据：evidence-gathering(取证纪律) + shared-core-gate(共享门禁) → 统一入口·自动升降。 🆕 v1.2：规则（BR类） 三步→查存量协议·补 Step 0 查任务主表 + 触发词扩展（提示存量债/判断专门窗口）·经验#35。 🆕 v1.4：八步→九步·补 Step 8 查管道体系（触发线·非默认接日治·出生定线）·2026-08-15 对抗式审计收敛。 🆕 v1.5：九步→十步·补 "
+  },
+  "avatar": "avatars/expert.png",
+  "defaultInitPrompt": {
+    "zh": "以基础设施查证专家身份开展工作并给出可复算结论",
+    "en": "Act as infrastructure-audit with recomputable evidence"
+  },
+  "plugin": "infrastructure-audit",
+  "tags": [
+    {
+      "zh": "基础设施查证专家",
+      "en": "Infrastructure Audit"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "按基础设施查证专家方法链执行并给出证据",
+      "en": "Run infrastructure-audit method chain with evidence"
+    }
+  ]
+}

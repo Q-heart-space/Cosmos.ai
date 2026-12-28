@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8">
+<title>Q博士 能力市场（产品商店·113 项）</title>
+<style>
+body{font-family:'Segoe UI',sans-serif;margin:24px;background:#f8f9fa;max-width:960px;margin:24px auto}
+h2{color:#1a1a2e} .sub{color:#666;font-size:13px;margin-bottom:20px}
+.card{background:#fff;border:1px solid #e2e6ea;border-radius:8px;padding:14px 16px;margin-bottom:12px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.card-head{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.form-badge{background:#1a1a2e;color:#fff;border-radius:4px;padding:2px 8px;font-size:11px}
+.status{font-size:11px;padding:2px 8px;border-radius:10px}
+.status.ok{background:#d4edda;color:#155724} .status.warn{background:#fff3cd;color:#856404}
+.card-desc{font-size:13px;color:#333;margin-bottom:6px}
+.card-use{font-size:12px;color:#0066cc;background:#f0f7ff;border-radius:4px;padding:4px 8px}
+.card-use a{margin-left:8px;color:#856404;text-decoration:none;font-size:11px}
+.detail table{border-collapse:collapse;width:100%;margin-top:8px;font-size:12px}
+.detail th{background:#f1f3f5;text-align:left;padding:4px 8px;width:100px}
+.detail td{padding:4px 8px;border-bottom:1px solid #eee}
+.nav{margin:16px 0;font-size:13px}
+.nav a{margin-right:12px;color:#0066cc;text-decoration:none}
+</style></head><body>
+<h2>🛍️ Q博士 能力市场</h2>
+<div class="sub">113 项能力 · 六形态 · 每日自动更新（E-1 产品商店 v1.3·点击「详情」看治理字段）</div>
+<div class="nav">
+  <a href="#skill">Skill</a><a href="#expert">Expert</a><a href="#expertteam">ExpertTeam</a>
+  <a href="#plugin">Plugin</a><a href="#connector">Connector</a><a href="#automation">Automation</a>
+</div>
+<div id="cards"><div class="card" id="plugin">
+  <div class="card-head"><span class="form-badge">Plugin</span><b>qdr.host.deploy</b>
+  <span class="status warn">未评估</span></div>
+  <div class="card-desc">[宿主部署] 安装/自愈 <host> 的 Q博士 插件注册面（意图识别 qdr-intent-route ∧ MCP 桥 mcp-qdr ∧ 专家预设 10 </div>
+  <div class="card-use">💡 怎么用：说「装/修 DSH 插件」，或 capability_cli install qdr.host.deploy --host dsh <a href="javascript:void(0)" onclick="document.getElementById('d-qdr-host-deploy').style.display=document.getElementById('d-qdr-host-deploy').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-qdr-host-deploy' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>未评估</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>待回填</td></tr></table></div>
+</div>
+<div class="card" id="connector">
+  <div class="card-head"><span class="form-badge">Connector</span><b>qdr.capability.plane</b>
+  <span class="status warn">未评估</span></div>
+  <div class="card-desc">[宿主能力面] 查询指定宿主（workbuddy/codex/dsh_global/dsh_qdr/hermes/online/all）在 Q博士 的全部能力面</div>
+  <div class="card-use">💡 怎么用：自然语言触发 <a href="javascript:void(0)" onclick="document.getElementById('d-qdr-capability-plane').style.display=document.getElementById('d-qdr-capability-plane').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-qdr-capability-plane' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>未评估</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>待回填</td></tr></table></div>
+</div>
+<div class="card" id="connector">
+  <div class="card-head"><span class="form-badge">Connector</span><b>qdr.capability.search</b>
+  <span class="status warn">未评估</span></div>
+  <div class="card-desc">[能力检索] 通过既有 capability_cli 查询 Q博士 能力注册表；比较型问句先过历史快照基线门禁，返回匹配能力/脚本/META</div>
+  <div class="card-use">💡 怎么用：说「用 Q博士 查/找 XX 能力」 <a href="javascript:void(0)" onclick="document.getElementById('d-qdr-capability-search').style.display=document.getElementById('d-qdr-capability-search').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-qdr-capability-search' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>未评估</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>待回填</td></tr></table></div>
+</div>
+<div class="card" id="connector">
+  <div class="card-head"><span class="form-badge">Connector</span><b>qdr.knowledge.pull</b>
+  <span class="status warn">未评估</span></div>
+  <div class="card-desc">共享治理候选检索：META/PTN/反模式按shared声明返回候选、来源与覆盖三态；适用性未判、判据未执行，不代表授权或采纳</div>
+  <div class="card-use">💡 怎么用：说「用 Q博士 拉取 XX 知识/经验」 <a href="javascript:void(0)" onclick="document.getElementById('d-qdr-knowledge-pull').style.display=document.getElementById('d-qdr-knowledge-pull').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-qdr-knowledge-pull' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>未评估</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>待回填</td></tr></table></div>
+</div>
+<div class="card" id="connector">
+  <div class="card-head"><span class="form-badge">Connector</span><b>qdr.skill.list</b>
+  <span class="status warn">未评估</span></div>
+  <div class="card-desc">[技能列表] 列出 Q博士 用户级技能（~/.workbuddy/skills/·含 SKILL.md 的目录）</div>
+  <div class="card-use">💡 怎么用：说「用 Q博士 看有哪些技能」 <a href="javascript:void(0)" onclick="document.getElementById('d-qdr-skill-list').style.display=document.getElementById('d-qdr-skill-list').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-qdr-skill-list' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>未评估</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>待回填</td></tr></table></div>
+</div>
+<div class="card" id="connector">
+  <div class="card-head"><span class="form-badge">Connector</span><b>qdr.skill.read</b>
+  <span class="status warn">未评估</span></div>
+  <div class="card-desc">[技能读取] 读取指定技能的 SKILL.md 内容（路径逃逸已加固）</div>
+  <div class="card-use">💡 怎么用：说「用 Q博士 看 XX 技能怎么做」 <a href="javascript:void(0)" onclick="document.getElementById('d-qdr-skill-read').style.display=document.getElementById('d-qdr-skill-read').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-qdr-skill-read' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>未评估</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>待回填</td></tr></table></div>
+</div>
+<div class="card" id="connector">
+  <div class="card-head"><span class="form-badge">Connector</span><b>qdr.concept.search</b>
+  <span class="status warn">未评估</span></div>
+  <div class="card-desc">[概念检索] 查询核心概念术语表（281 概念·语义匹配）</div>
+  <div class="card-use">💡 怎么用：说「用 Q博士 查 XX 概念/定义」 <a href="javascript:void(0)" onclick="document.getElementById('d-qdr-concept-search').style.display=document.getElementById('d-qdr-concept-search').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-qdr-concept-search' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>未评估</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>待回填</td></tr></table></div>
+</div>
+<div class="card" id="connector">
+  <div class="card-head"><span class="form-badge">Connector</span><b>qdr.rule.query</b>
+  <span class="status warn">未评估</span></div>
+  <div class="card-desc">[规则查询] 查询 Q博士 铁律（读 MEMORY.md + MEMORY_RULES.md）</div>
+  <div class="card-use">💡 怎么用：说「用 Q博士 查 XX 铁律/规则」 <a href="javascript:void(0)" onclick="document.getElementById('d-qdr-rule-query').style.display=document.getElementById('d-qdr-rule-query').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-qdr-rule-query' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>未评估</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>待回填</td></tr></table></div>
+</div>
+<div class="card" id="connector">
+  <div class="card-head"><span class="form-badge">Connector</span><b>qdr.intent.route</b>
+  <span class="status warn">未评估</span></div>
+  <div class="card-desc">[意图路由] 跨宿主意图路由（qdr_router·PTN-68）·十段链第④段：在第②段对象域与第③段 executor_kind/ref 已由分诊结果确定后</div>
+  <div class="card-use">💡 怎么用：说任意任务意图（自动路由） <a href="javascript:void(0)" onclick="document.getElementById('d-qdr-intent-route').style.display=document.getElementById('d-qdr-intent-route').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-qdr-intent-route' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>未评估</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>待回填</td></tr></table></div>
+</div>
+<div class="card" id="connector">
+  <div class="card-head"><span class="form-badge">Connector</span><b>qdr.plan.precheck</b>
+  <span class="status warn">未评估</span></div>
+  <div class="card-desc">[计划预检] R-M1 计划前强制预检门禁（C0-C5·未过不执行）·SSOT=scripts/pre_plan_check.py·跨宿主统一入口（codex/</div>
+  <div class="card-use">💡 怎么用：自然语言触发 <a href="javascript:void(0)" onclick="document.getElementById('d-qdr-plan-precheck').style.display=document.getElementById('d-qdr-plan-precheck').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-qdr-plan-precheck' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>未评估</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>待回填</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>qdr.credential.resolve</b>
+  <span class="status warn">未评估</span></div>
+  <div class="card-desc">[凭据解析] 跨宿主凭据受控解析（规范 §3.1·反模式 #103 载体·C5'-R 只读腿 2026-09-05）——复用 credential_bridge</div>
+  <div class="card-use">💡 怎么用：自然语言触发 <a href="javascript:void(0)" onclick="document.getElementById('d-qdr-credential-resolve').style.display=document.getElementById('d-qdr-credential-resolve').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-qdr-credential-resolve' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>未评估</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>待回填</td></tr></table></div>
+</div>
+<div class="card" id="connector">
+  <div class="card-head"><span class="form-badge">Connector</span><b>qdr.delegation.list</b>
+  <span class="status warn">未评估</span></div>
+  <div class="card-desc">[委托队列·list] 列出待执行委托（GDP P1 通用委托队列）——Q博士 治理空间签发·目标宿主可查 pending（本宿主 target 或 any）·</div>
+  <div class="card-use">💡 怎么用：自然语言触发 <a href="javascript:void(0)" onclick="document.getElementById('d-qdr-delegation-list').style.display=document.getElementById('d-qdr-delegation-list').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-qdr-delegation-list' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>未评估</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>待回填</td></tr></table></div>
+</div>
+<div class="card" id="connector">
+  <div class="card-head"><span class="form-badge">Connector</span><b>qdr.delegation.status</b>
+  <span class="status warn">未评估</span></div>
+  <div class="card-desc">[委托队列·status] 查委托单状态（任意宿主可查·pending/accepted/archived 三目录遍历）——纯读（delegation_queu</div>
+  <div class="card-use">💡 怎么用：自然语言触发 <a href="javascript:void(0)" onclick="document.getElementById('d-qdr-delegation-status').style.display=document.getElementById('d-qdr-delegation-status').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-qdr-delegation-status' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>未评估</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>待回填</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>qdr.delegation.accept</b>
+  <span class="status warn">未评估</span></div>
+  <div class="card-desc">[委托队列·accept] 接受委托（pending → accepted·原子 CAS·防双执行 P1-3）——**受控写**：验签/哈希→解密→write_</div>
+  <div class="card-use">💡 怎么用：自然语言触发 <a href="javascript:void(0)" onclick="document.getElementById('d-qdr-delegation-accept').style.display=document.getElementById('d-qdr-delegation-accept').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-qdr-delegation-accept' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>未评估</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>待回填</td></tr></table></div>
+</div>
+<div class="card" id="connector">
+  <div class="card-head"><span class="form-badge">Connector</span><b>qdr.change.propose</b>
+  <span class="status warn">未评估</span></div>
+  <div class="card-desc">[变更提案] 只读变更请求提案生成（对齐 plan.precheck 先例）——宿主对 Q博士 空间提出变更·校验目标可行性（存在性/受管区/D5 白名单/必经</div>
+  <div class="card-use">💡 怎么用：自然语言触发 <a href="javascript:void(0)" onclick="document.getElementById('d-qdr-change-propose').style.display=document.getElementById('d-qdr-change-propose').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-qdr-change-propose' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>未评估</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>待回填</td></tr></table></div>
+</div>
+<div class="card" id="connector">
+  <div class="card-head"><span class="form-badge">Connector</span><b>qdr.coverage.check</b>
+  <span class="status warn">未评估</span></div>
+  <div class="card-desc">[覆盖·check] 输出前语义覆盖 gate（R-03·coverage_gate）·断言本轮输出是否覆盖账本 active 约束·漏覆盖→fail 报警</div>
+  <div class="card-use">💡 怎么用：自然语言触发 <a href="javascript:void(0)" onclick="document.getElementById('d-qdr-coverage-check').style.display=document.getElementById('d-qdr-coverage-check').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-qdr-coverage-check' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>未评估</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>待回填</td></tr></table></div>
+</div>
+<div class="card" id="connector">
+  <div class="card-head"><span class="form-badge">Connector</span><b>qdr.ledger.context</b>
+  <span class="status warn">未评估</span></div>
+  <div class="card-desc">[账本·context] 只读输出全量 active 稳定约束（coverage_gate --context）——换宿主不丢约束的标准读入口·Codex/DS</div>
+  <div class="card-use">💡 怎么用：自然语言触发 <a href="javascript:void(0)" onclick="document.getElementById('d-qdr-ledger-context').style.display=document.getElementById('d-qdr-ledger-context').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-qdr-ledger-context' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>未评估</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>待回填</td></tr></table></div>
+</div>
+<div class="card" id="connector">
+  <div class="card-head"><span class="form-badge">Connector</span><b>qdr.context.bundle</b>
+  <span class="status warn">未评估</span></div>
+  <div class="card-desc">[最小跨宿主上下文包·R-05] 生成轻宿主可消费的最小上下文包——context_contract 契约 + decision_state 窗口约束 + ru</div>
+  <div class="card-use">💡 怎么用：自然语言触发 <a href="javascript:void(0)" onclick="document.getElementById('d-qdr-context-bundle').style.display=document.getElementById('d-qdr-context-bundle').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-qdr-context-bundle' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>未评估</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>待回填</td></tr></table></div>
+</div>
+<div class="card" id="connector">
+  <div class="card-head"><span class="form-badge">Connector</span><b>qdr.file.read</b>
+  <span class="status warn">未评估</span></div>
+  <div class="card-desc">[用户域·读] 读使用者自己的文件（沙箱根内·🛑 治理仓拒绝）——read_only=true ⇒ MCP 通道按投影规则可投射。🆕 v1.1.0（2026-1</div>
+  <div class="card-use">💡 怎么用：自然语言触发 <a href="javascript:void(0)" onclick="document.getElementById('d-qdr-file-read').style.display=document.getElementById('d-qdr-file-read').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-qdr-file-read' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>未评估</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>待回填</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>qdr.file.write</b>
+  <span class="status warn">未评估</span></div>
+  <div class="card-desc">[用户域·写] 写使用者自己的文件（沙箱根内·🛑 治理仓拒绝·人类裁决 2026-09-28「任务平台都可以写」）——🆕 2026-09-30 订正（herme</div>
+  <div class="card-use">💡 怎么用：自然语言触发 <a href="javascript:void(0)" onclick="document.getElementById('d-qdr-file-write').style.display=document.getElementById('d-qdr-file-write').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-qdr-file-write' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>未评估</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>待回填</td></tr></table></div>
+</div>
+<div class="card" id="connector">
+  <div class="card-head"><span class="form-badge">Connector</span><b>qdr.intel.absorb</b>
+  <span class="status warn">未评估</span></div>
+  <div class="card-desc">[外部情报·吸收**提示**] 对**使用者请求中的外部材料**跑五层**机器读数**（L1 来源权威/L2 事实可验证/L3 第一性/L4 跨空间/L5 可证</div>
+  <div class="card-use">💡 怎么用：自然语言触发 <a href="javascript:void(0)" onclick="document.getElementById('d-qdr-intel-absorb').style.display=document.getElementById('d-qdr-intel-absorb').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-qdr-intel-absorb' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>未评估</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>待回填</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>qdr.receipt.push</b>
+  <span class="status warn">未评估</span></div>
+  <div class="card-desc">回执回流（用户域写·内部系统动作）——业务用户只提交 `decision`、`decision_trace_id`、`scope_confirmation`；宿</div>
+  <div class="card-use">💡 怎么用：自然语言触发 <a href="javascript:void(0)" onclick="document.getElementById('d-qdr-receipt-push').style.display=document.getElementById('d-qdr-receipt-push').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-qdr-receipt-push' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>未评估</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>待回填</td></tr></table></div>
+</div>
+<div class="card" id="connector">
+  <div class="card-head"><span class="form-badge">Connector</span><b>qdr.decision.audit</b>
+  <span class="status warn">未评估</span></div>
+  <div class="card-desc">决策资产**支持契约**读数（五块最小契约＋采纳三态·只读）——业务空间可达</div>
+  <div class="card-use">💡 怎么用：自然语言触发 <a href="javascript:void(0)" onclick="document.getElementById('d-qdr-decision-audit').style.display=document.getElementById('d-qdr-decision-audit').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-qdr-decision-audit' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>未评估</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>待回填</td></tr></table></div>
+</div>
+<div class="card" id="connector">
+  <div class="card-head"><span class="form-badge">Connector</span><b>qdr.decision.preview</b>
+  <span class="status warn">未评估</span></div>
+  <div class="card-desc">治理样本决策支持包候选（只读）——仅覆盖‘当前宿主会话是否接入 QDR MCP’；输出结构化候选或具名无场景/无会话降级，不自动裁定、执行或回传。</div>
+  <div class="card-use">💡 怎么用：自然语言触发 <a href="javascript:void(0)" onclick="document.getElementById('d-qdr-decision-preview').style.display=document.getElementById('d-qdr-decision-preview').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-qdr-decision-preview' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>未评估</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>待回填</td></tr></table></div>
+</div>
+<div class="card" id="connector">
+  <div class="card-head"><span class="form-badge">Connector</span><b>qdr.decision.triage</b>
+  <span class="status warn">未评估</span></div>
+  <div class="card-desc">决策请求分诊只读读数（六态入口面·业务场景包交接可见；不自动取数）</div>
+  <div class="card-use">💡 怎么用：自然语言触发 <a href="javascript:void(0)" onclick="document.getElementById('d-qdr-decision-triage').style.display=document.getElementById('d-qdr-decision-triage').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-qdr-decision-triage' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>未评估</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>待回填</td></tr></table></div>
+</div>
+<div class="card" id="connector">
+  <div class="card-head"><span class="form-badge">Connector</span><b>qdr.status</b>
+  <span class="status warn">未评估</span></div>
+  <div class="card-desc">业务面状态只读（**人话**·零字段名/编号/哈希·拿不到的事实写「未判定」）；按同一 trace 回读候选收据、用户域收到与治理侧 applied/consu</div>
+  <div class="card-use">💡 怎么用：自然语言触发 <a href="javascript:void(0)" onclick="document.getElementById('d-qdr-status').style.display=document.getElementById('d-qdr-status').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-qdr-status' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>未评估</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>待回填</td></tr></table></div>
+</div>
+<div class="card" id="connector">
+  <div class="card-head"><span class="form-badge">Connector</span><b>qdr.brief</b>
+  <span class="status warn">未评估</span></div>
+  <div class="card-desc">业务面决策卡六段（结论/建议动作/依据摘要/反证风险/置信度三档/该你拍板的那一件事·**不替用户拍板**）；参数示例：{"text":"…","context</div>
+  <div class="card-use">💡 怎么用：自然语言触发 <a href="javascript:void(0)" onclick="document.getElementById('d-qdr-brief').style.display=document.getElementById('d-qdr-brief').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-qdr-brief' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>未评估</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>待回填</td></tr></table></div>
+</div>
+<div class="card" id="connector">
+  <div class="card-head"><span class="form-badge">Connector</span><b>qdr.connector.list</b>
+  <span class="status warn">未评估</span></div>
+  <div class="card-desc">[连接器列表] 列出已登记连接器（governance/data/connector_registry.json·canonical_id/平台/所连系统/别名</div>
+  <div class="card-use">💡 怎么用：自然语言触发 <a href="javascript:void(0)" onclick="document.getElementById('d-qdr-connector-list').style.display=document.getElementById('d-qdr-connector-list').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-qdr-connector-list' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>未评估</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>待回填</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>qdr.decision.exec</b>
+  <span class="status warn">未评估</span></div>
+  <div class="card-desc">决策执行门（**写入面**）——把已裁定的决策意图落到执行；宿主无关·fail-closed·三态 rc。🩹 2026-10-12 **丢失更新补回**：本动作</div>
+  <div class="card-use">💡 怎么用：自然语言触发 <a href="javascript:void(0)" onclick="document.getElementById('d-qdr-decision-exec').style.display=document.getElementById('d-qdr-decision-exec').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-qdr-decision-exec' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>未评估</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>待回填</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:adversarial-audit</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（adversarial-audit）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「adversarial-audit」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-adversarial-audit').style.display=document.getElementById('d-skill-adversarial-audit').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-adversarial-audit' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:agent-team-orchestration</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（agent-team-orchestration）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- 建团队 - 多人协作 - Agent协作 - 团队编排」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-agent-team-orchestration').style.display=document.getElementById('d-skill-agent-team-orchestration').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-agent-team-orchestration' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:ai-drift-guard</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（ai-drift-guard）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「ai-drift-guard」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-ai-drift-guard').style.display=document.getElementById('d-skill-ai-drift-guard').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-ai-drift-guard' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:approval-queue</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（approval-queue）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「approval-queue」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-approval-queue').style.display=document.getElementById('d-skill-approval-queue').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-approval-queue' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:asset-rename-cascade-sync</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（asset-rename-cascade-sync）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- 改名同步 - 移动脚本 - 引用同步 - 级联同步 - rename sync - 资产归位后同步 - 改名后扫描残」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-asset-rename-cascade-sync').style.display=document.getElementById('d-skill-asset-rename-cascade-sync').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-asset-rename-cascade-sync' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:capability-market</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（capability-market）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「capability-market」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-capability-market').style.display=document.getElementById('d-skill-capability-market').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-capability-market' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:claim-evidence-validation</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（claim-evidence-validation）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- claim验证 - 证据验证 - claim可反查 - receipt反查 - 采纳验证 - 证据卡校验 - REC」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-claim-evidence-validation').style.display=document.getElementById('d-skill-claim-evidence-validation').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-claim-evidence-validation' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:competitor-product-analysis</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（competitor-product-analysis）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- 竞品分析 - 竞品对标 - 竞争对比 - 海事竞品 - 嵌入式BOX竞品 - 查竞品 - 竞品 - 分析竞品 - 竞」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-competitor-product-analysis').style.display=document.getElementById('d-skill-competitor-product-analysis').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-competitor-product-analysis' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:constitution-steward</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（constitution-steward）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「constitution-steward」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-constitution-steward').style.display=document.getElementById('d-skill-constitution-steward').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-constitution-steward' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:critical-absorption-check</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（critical-absorption-check）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「critical-absorption-check」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-critical-absorption-check').style.display=document.getElementById('d-skill-critical-absorption-check').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-critical-absorption-check' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:cross-space-governance-steward</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（cross-space-governance-steward）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- 治理补强 - 跨空间 - 跨空间共振 - PTN预检 - 扫描外部空间 - 跨空间分级 - PTN 预检」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-cross-space-governance-steward').style.display=document.getElementById('d-skill-cross-space-governance-steward').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-cross-space-governance-steward' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:cross-space-realtime-feedback</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（cross-space-realtime-feedback）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「cross-space-realtime-feedback」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-cross-space-realtime-feedback').style.display=document.getElementById('d-skill-cross-space-realtime-feedback').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-cross-space-realtime-feedback' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:decision-expert</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（decision-expert）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「decision-expert」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-decision-expert').style.display=document.getElementById('d-skill-decision-expert').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-decision-expert' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:deprecated-skill-chain-cleanup</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（deprecated-skill-chain-cleanup）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- deprecated清理 - 清理废弃技能 - 技能残留引用 - UI还有废弃技能 - 废弃技能还在显示 - 技能界」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-deprecated-skill-chain-cleanup').style.display=document.getElementById('d-skill-deprecated-skill-chain-cleanup').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-deprecated-skill-chain-cleanup' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:detector-signal-triage</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（detector-signal-triage）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「detector-signal-triage」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-detector-signal-triage').style.display=document.getElementById('d-skill-detector-signal-triage').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-detector-signal-triage' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:drq-rule-generation-pipeline</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（drq-rule-generation-pipeline）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- 规则生成 - 固化规则 - 提取规则 - 规则登记 - 登记规则 - 登记稳定规则 - 注册规则 - 问题升级 - 」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-drq-rule-generation-pipeline').style.display=document.getElementById('d-skill-drq-rule-generation-pipeline').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-drq-rule-generation-pipeline' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:dynamic-asset-steward</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（dynamic-asset-steward）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- 资产修复 - 修复引用 - 同步资产 - 资产体检 - 资产健康 - 资产迁移 - 文件归位 - 自动归类 - 动态」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-dynamic-asset-steward').style.display=document.getElementById('d-skill-dynamic-asset-steward').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-dynamic-asset-steward' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:fae-knowledge-base</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（fae-knowledge-base）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「fae-knowledge-base」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-fae-knowledge-base').style.display=document.getElementById('d-skill-fae-knowledge-base').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-fae-knowledge-base' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:fde-onboarding-skeleton</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（fde-onboarding-skeleton）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「fde-onboarding-skeleton」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-fde-onboarding-skeleton').style.display=document.getElementById('d-skill-fde-onboarding-skeleton').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-fde-onboarding-skeleton' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:governance-audit-team</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（governance-audit-team）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- 治理审计团 - 召唤治理审计团 - 治理团 - 治理编队」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-governance-audit-team').style.display=document.getElementById('d-skill-governance-audit-team').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-governance-audit-team' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:governance-deep-audit</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（governance-deep-audit）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- 深度治理 - 治理深审 - 深度审计 - 治理体系诊断 - 结构性缺陷」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-governance-deep-audit').style.display=document.getElementById('d-skill-governance-deep-audit').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-governance-deep-audit' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:governance-deepening-protocol</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（governance-deepening-protocol）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「governance-deepening-protocol」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-governance-deepening-protocol').style.display=document.getElementById('d-skill-governance-deepening-protocol').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-governance-deepening-protocol' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:governance-repair-team</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（governance-repair-team）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- 治理修复团 - 修复团 - 端到端修复 - 按标准流程修复 - 相似问题怎么修 - 修复标准流程 - 全链修复 - 」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-governance-repair-team').style.display=document.getElementById('d-skill-governance-repair-team').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-governance-repair-team' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:harvest-push</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（harvest-push）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「harvest-push」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-harvest-push').style.display=document.getElementById('d-skill-harvest-push').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-harvest-push' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:host-runtime-triage</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（host-runtime-triage）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- 宿主卡顿 - 整体变慢 - 命令变慢 - 进程启动慢 - 解释器启动慢 - 为什么这么慢 - CPU争抢 - 资源抢」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-host-runtime-triage').style.display=document.getElementById('d-skill-host-runtime-triage').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-host-runtime-triage' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:industry-intelligence-sourcebook</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（industry-intelligence-sourcebook）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- 行业情报源 - 竞品公司清单 - 展会清单 - 标准组织清单 - 情报源配置」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-industry-intelligence-sourcebook').style.display=document.getElementById('d-skill-industry-intelligence-sourcebook').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-industry-intelligence-sourcebook' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:industry-report-studio</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（industry-report-studio）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- 行业报告 - 工控机应用报告 - IPC应用报告 - 搭报告框架 - 报告脚手架 - 生成行业报告 - 新建行业报告」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-industry-report-studio').style.display=document.getElementById('d-skill-industry-report-studio').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-industry-report-studio' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:industry-research-analyst</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（industry-research-analyst）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- 行业研究分析师 - 研究判断 - 战略重估 - 双基准线 - 六段结论」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-industry-research-analyst').style.display=document.getElementById('d-skill-industry-research-analyst').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-industry-research-analyst' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:infrastructure-audit</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（infrastructure-audit）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「infrastructure-audit」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-infrastructure-audit').style.display=document.getElementById('d-skill-infrastructure-audit').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-infrastructure-audit' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:inject-push</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（inject-push）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「inject-push」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-inject-push').style.display=document.getElementById('d-skill-inject-push').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-inject-push' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:memory-management</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（memory-management）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- 检查记忆 - 记忆完整 - 更新记忆 - 验记忆 - 为什么又忘了」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-memory-management').style.display=document.getElementById('d-skill-memory-management').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-memory-management' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:memory-self-healing</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（memory-self-healing）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- 记忆巡检 - 记忆自检 - self-healing - 跑一下记忆检查」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-memory-self-healing').style.display=document.getElementById('d-skill-memory-self-healing').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-memory-self-healing' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:meta-audit-corrector</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（meta-audit-corrector）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- 修正这个分析 - 修正分析结论 - 任务ID符合标准吗 - ID符合综合规划吗 - 审计报告放哪了 - 审计报告放错」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-meta-audit-corrector').style.display=document.getElementById('d-skill-meta-audit-corrector').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-meta-audit-corrector' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:meta-library-steward</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（meta-library-steward）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- 元模式盘点 - 元模式清理 - META 库巡检 - META 重复 - 元模式质量问题 - 反模式表巡检 - 反模」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-meta-library-steward').style.display=document.getElementById('d-skill-meta-library-steward').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-meta-library-steward' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:multi-agent-orchestrator</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（multi-agent-orchestrator）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- 并行任务 - 多任务 - 同时执行 - 并行执行 - 一起做」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-multi-agent-orchestrator').style.display=document.getElementById('d-skill-multi-agent-orchestrator').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-multi-agent-orchestrator' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:nine-dimension-interrogation-pipeline</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（nine-dimension-interrogation-pipeline）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「nine-dimension-interrogation-pipeline」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-nine-dimension-interrogation-pipeline').style.display=document.getElementById('d-skill-nine-dimension-interrogation-pipeline').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-nine-dimension-interrogation-pipeline' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:platform-content-copy</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（platform-content-copy）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- 多平台推广文章 - 平台差异化文章 - 平台分发文章 - 百家号文章 - 知乎文章 - CSDN文章 - platf」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-platform-content-copy').style.display=document.getElementById('d-skill-platform-content-copy').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-platform-content-copy' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:product-data-pipeline</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（product-data-pipeline）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- 数据清洗 - 品类归类 - 品类归并 - ERP数据处理 - 渠道过滤 - 售后分析」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-product-data-pipeline').style.display=document.getElementById('d-skill-product-data-pipeline').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-product-data-pipeline' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:product-marketing-copy</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（product-marketing-copy）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- 推广文案 - 官网产品页文案 - 电商策划文案 - 海报文案 - SEO关键词库 - 规格书转文案」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-product-marketing-copy').style.display=document.getElementById('d-skill-product-marketing-copy').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-product-marketing-copy' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:qdr-bridge</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（qdr-bridge）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「qdr-bridge」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-qdr-bridge').style.display=document.getElementById('d-skill-qdr-bridge').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-qdr-bridge' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:qdr-deep-governance-planning</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（qdr-deep-governance-planning）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「qdr-deep-governance-planning」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-qdr-deep-governance-planning').style.display=document.getElementById('d-skill-qdr-deep-governance-planning').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-qdr-deep-governance-planning' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:qdr-external-publish</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（qdr-external-publish）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「qdr-external-publish」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-qdr-external-publish').style.display=document.getElementById('d-skill-qdr-external-publish').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-qdr-external-publish' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:qdr-full-chain-audit</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（qdr-full-chain-audit）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「qdr-full-chain-audit」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-qdr-full-chain-audit').style.display=document.getElementById('d-skill-qdr-full-chain-audit').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-qdr-full-chain-audit' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:qdr-git-sync</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（qdr-git-sync）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「qdr-git-sync」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-qdr-git-sync').style.display=document.getElementById('d-skill-qdr-git-sync').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-qdr-git-sync' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:qdr-meta-governance-review</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（qdr-meta-governance-review）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「qdr-meta-governance-review」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-qdr-meta-governance-review').style.display=document.getElementById('d-skill-qdr-meta-governance-review').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-qdr-meta-governance-review' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:qdr-new-script-pipeline</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（qdr-new-script-pipeline）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- 新建脚本 - 创建脚本 - 建个脚本 - 帮我建脚本 - 写个脚本 - 脚本注册 - 新脚本管线 - 修改脚本 - 」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-qdr-new-script-pipeline').style.display=document.getElementById('d-skill-qdr-new-script-pipeline').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-qdr-new-script-pipeline' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:qdr-orchestrator</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（qdr-orchestrator）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- 总调度 - 该谁做 - 用哪个技能 - 派给谁 - 谁来执行」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-qdr-orchestrator').style.display=document.getElementById('d-skill-qdr-orchestrator').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-qdr-orchestrator' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:qdr-preguard</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（qdr-preguard）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- 预检 - 门禁 - 跑偏自检 - 防跑偏 - 设计完整性 - 查范围 - 设计规划 - 排查 - 深挖 - 改配置 」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-qdr-preguard').style.display=document.getElementById('d-skill-qdr-preguard').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-qdr-preguard' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:repair-expert</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（repair-expert）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- 修复专家 - 修复 - 排查 - 遗漏 - 根治 - 根因 - 溯源治本 - 同源根治 - 又出现 - 还是不对 -」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-repair-expert').style.display=document.getElementById('d-skill-repair-expert').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-repair-expert' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:report-content-coherence</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（report-content-coherence）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「report-content-coherence」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-report-content-coherence').style.display=document.getElementById('d-skill-report-content-coherence').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-report-content-coherence' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:report-deliver</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（report-deliver）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「report-deliver」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-report-deliver').style.display=document.getElementById('d-skill-report-deliver').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-report-deliver' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:report-pdf-builder</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（report-pdf-builder）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「report-pdf-builder」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-report-pdf-builder').style.display=document.getElementById('d-skill-report-pdf-builder').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-report-pdf-builder' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:report-verify</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（report-verify）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- apq-report-verify # 🆕 2026-11-09 旧名保留（通用化改名兼容） - 格式校验 - ap」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-report-verify').style.display=document.getElementById('d-skill-report-verify').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-report-verify' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:skill-review</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（skill-review）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- 审阅技能 - 技能审计 - 技能质量检查 - 这个技能有什么问题 - 技能体检 - review skill - s」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-skill-review').style.display=document.getElementById('d-skill-skill-review').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-skill-review' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:skill-sync</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（skill-sync）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「skill-sync」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-skill-sync').style.display=document.getElementById('d-skill-skill-sync').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-skill-sync' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:task-retrospective</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（task-retrospective）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- 复盘 - 深度溯源 - 五模式复盘 - 四模式复盘 - 元模式复盘 - 强制深度复盘 - 全时空复盘 - 原点复盘 」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-task-retrospective').style.display=document.getElementById('d-skill-task-retrospective').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-task-retrospective' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="skill">
+  <div class="card-head"><span class="form-badge">Skill</span><b>skill:task-router</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc">Q博士 技能（task-router）·治理方法</div>
+  <div class="card-use">💡 怎么用：说「- 路由 - 任务类型 - 下一步技能 - 方法选择」 <a href="javascript:void(0)" onclick="document.getElementById('d-skill-task-router').style.display=document.getElementById('d-skill-task-router').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-skill-task-router' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>跨宿主同步（skill-sync）</td></tr><tr><th>决策单元</th><td>cross_host_skills 注册·治理回路承载</td></tr></table></div>
+</div>
+<div class="card" id="expert">
+  <div class="card-head"><span class="form-badge">Expert</span><b>expert:decision-expert</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc"></div>
+  <div class="card-use">💡 怎么用：直接问（情报分析/反馈评估/治理审计） <a href="javascript:void(0)" onclick="document.getElementById('d-expert-decision-expert').style.display=document.getElementById('d-expert-decision-expert').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-expert-decision-expert' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>专家角色·按职能调用</td></tr></table></div>
+</div>
+<div class="card" id="expert">
+  <div class="card-head"><span class="form-badge">Expert</span><b>expert:repair-expert</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc"></div>
+  <div class="card-use">💡 怎么用：直接问（情报分析/反馈评估/治理审计） <a href="javascript:void(0)" onclick="document.getElementById('d-expert-repair-expert').style.display=document.getElementById('d-expert-repair-expert').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-expert-repair-expert' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>专家角色·按职能调用</td></tr></table></div>
+</div>
+<div class="card" id="expert">
+  <div class="card-head"><span class="form-badge">Expert</span><b>expert:realtime-feedback-expert</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc"></div>
+  <div class="card-use">💡 怎么用：直接问（情报分析/反馈评估/治理审计） <a href="javascript:void(0)" onclick="document.getElementById('d-expert-realtime-feedback-expert').style.display=document.getElementById('d-expert-realtime-feedback-expert').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-expert-realtime-feedback-expert' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>专家角色·按职能调用</td></tr></table></div>
+</div>
+<div class="card" id="expert">
+  <div class="card-head"><span class="form-badge">Expert</span><b>expert:governance-auditor</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc"></div>
+  <div class="card-use">💡 怎么用：直接问（情报分析/反馈评估/治理审计） <a href="javascript:void(0)" onclick="document.getElementById('d-expert-governance-auditor').style.display=document.getElementById('d-expert-governance-auditor').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-expert-governance-auditor' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>专家角色·按职能调用</td></tr></table></div>
+</div>
+<div class="card" id="expert">
+  <div class="card-head"><span class="form-badge">Expert</span><b>expert:intelligence-analyst</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc"></div>
+  <div class="card-use">💡 怎么用：直接问（情报分析/反馈评估/治理审计） <a href="javascript:void(0)" onclick="document.getElementById('d-expert-intelligence-analyst').style.display=document.getElementById('d-expert-intelligence-analyst').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-expert-intelligence-analyst' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>专家角色·按职能调用</td></tr></table></div>
+</div>
+<div class="card" id="expert">
+  <div class="card-head"><span class="form-badge">Expert</span><b>expert:adversarial-auditor</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc"></div>
+  <div class="card-use">💡 怎么用：直接问（情报分析/反馈评估/治理审计） <a href="javascript:void(0)" onclick="document.getElementById('d-expert-adversarial-auditor').style.display=document.getElementById('d-expert-adversarial-auditor').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-expert-adversarial-auditor' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>专家角色·按职能调用</td></tr></table></div>
+</div>
+<div class="card" id="expert">
+  <div class="card-head"><span class="form-badge">Expert</span><b>expert:governance-audit-team</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc"></div>
+  <div class="card-use">💡 怎么用：直接问（情报分析/反馈评估/治理审计） <a href="javascript:void(0)" onclick="document.getElementById('d-expert-governance-audit-team').style.display=document.getElementById('d-expert-governance-audit-team').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-expert-governance-audit-team' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>专家角色·按职能调用</td></tr></table></div>
+</div>
+<div class="card" id="expert">
+  <div class="card-head"><span class="form-badge">Expert</span><b>expert:governance-planner</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc"></div>
+  <div class="card-use">💡 怎么用：直接问（情报分析/反馈评估/治理审计） <a href="javascript:void(0)" onclick="document.getElementById('d-expert-governance-planner').style.display=document.getElementById('d-expert-governance-planner').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-expert-governance-planner' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>专家角色·按职能调用</td></tr></table></div>
+</div>
+<div class="card" id="expert">
+  <div class="card-head"><span class="form-badge">Expert</span><b>expert:full-chain-auditor</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc"></div>
+  <div class="card-use">💡 怎么用：直接问（情报分析/反馈评估/治理审计） <a href="javascript:void(0)" onclick="document.getElementById('d-expert-full-chain-auditor').style.display=document.getElementById('d-expert-full-chain-auditor').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-expert-full-chain-auditor' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>专家角色·按职能调用</td></tr></table></div>
+</div>
+<div class="card" id="expert">
+  <div class="card-head"><span class="form-badge">Expert</span><b>expert:meta-governance-reviewer</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc"></div>
+  <div class="card-use">💡 怎么用：直接问（情报分析/反馈评估/治理审计） <a href="javascript:void(0)" onclick="document.getElementById('d-expert-meta-governance-reviewer').style.display=document.getElementById('d-expert-meta-governance-reviewer').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-expert-meta-governance-reviewer' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>专家角色·按职能调用</td></tr></table></div>
+</div>
+<div class="card" id="expert">
+  <div class="card-head"><span class="form-badge">Expert</span><b>expert:industry-research-analyst</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc"></div>
+  <div class="card-use">💡 怎么用：直接问（情报分析/反馈评估/治理审计） <a href="javascript:void(0)" onclick="document.getElementById('d-expert-industry-research-analyst').style.display=document.getElementById('d-expert-industry-research-analyst').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-expert-industry-research-analyst' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>专家角色·按职能调用</td></tr></table></div>
+</div>
+<div class="card" id="expert">
+  <div class="card-head"><span class="form-badge">Expert</span><b>expert:governance-repair-team</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc"></div>
+  <div class="card-use">💡 怎么用：直接问（情报分析/反馈评估/治理审计） <a href="javascript:void(0)" onclick="document.getElementById('d-expert-governance-repair-team').style.display=document.getElementById('d-expert-governance-repair-team').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-expert-governance-repair-team' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>专家角色·按职能调用</td></tr></table></div>
+</div>
+<div class="card" id="expert">
+  <div class="card-head"><span class="form-badge">Expert</span><b>expert:infrastructure-audit</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc"></div>
+  <div class="card-use">💡 怎么用：直接问（情报分析/反馈评估/治理审计） <a href="javascript:void(0)" onclick="document.getElementById('d-expert-infrastructure-audit').style.display=document.getElementById('d-expert-infrastructure-audit').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-expert-infrastructure-audit' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>专家角色·按职能调用</td></tr></table></div>
+</div>
+<div class="card" id="expert">
+  <div class="card-head"><span class="form-badge">Expert</span><b>expert:meta-audit-corrector</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc"></div>
+  <div class="card-use">💡 怎么用：直接问（情报分析/反馈评估/治理审计） <a href="javascript:void(0)" onclick="document.getElementById('d-expert-meta-audit-corrector').style.display=document.getElementById('d-expert-meta-audit-corrector').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-expert-meta-audit-corrector' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>专家角色·按职能调用</td></tr></table></div>
+</div>
+<div class="card" id="expert">
+  <div class="card-head"><span class="form-badge">Expert</span><b>expert:nine-dimension-interrogation-pipeline</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc"></div>
+  <div class="card-use">💡 怎么用：直接问（情报分析/反馈评估/治理审计） <a href="javascript:void(0)" onclick="document.getElementById('d-expert-nine-dimension-interrogation-pipeline').style.display=document.getElementById('d-expert-nine-dimension-interrogation-pipeline').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-expert-nine-dimension-interrogation-pipeline' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>专家角色·按职能调用</td></tr></table></div>
+</div>
+<div class="card" id="expert">
+  <div class="card-head"><span class="form-badge">Expert</span><b>expert:qdr-new-script-pipeline</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc"></div>
+  <div class="card-use">💡 怎么用：直接问（情报分析/反馈评估/治理审计） <a href="javascript:void(0)" onclick="document.getElementById('d-expert-qdr-new-script-pipeline').style.display=document.getElementById('d-expert-qdr-new-script-pipeline').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-expert-qdr-new-script-pipeline' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>专家角色·按职能调用</td></tr></table></div>
+</div>
+<div class="card" id="expert">
+  <div class="card-head"><span class="form-badge">Expert</span><b>expert:skill-review</b>
+  <span class="status ok">有记录</span></div>
+  <div class="card-desc"></div>
+  <div class="card-use">💡 怎么用：直接问（情报分析/反馈评估/治理审计） <a href="javascript:void(0)" onclick="document.getElementById('d-expert-skill-review').style.display=document.getElementById('d-expert-skill-review').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-expert-skill-review' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>有记录</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>无记录</td></tr><tr><th>决策单元</th><td>专家角色·按职能调用</td></tr></table></div>
+</div>
+<div class="card" id="expertteam">
+  <div class="card-head"><span class="form-badge">ExpertTeam</span><b>expertteam:agent-team-orchestration</b>
+  <span class="status warn">协议载体</span></div>
+  <div class="card-desc">多Agent团队编排协议（agent-team-orchestration）·角色/任务生命周期/交接/审查</div>
+  <div class="card-use">💡 怎么用：自然语言触发 <a href="javascript:void(0)" onclick="document.getElementById('d-expertteam-agent-team-orchestration').style.display=document.getElementById('d-expertteam-agent-team-orchestration').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-expertteam-agent-team-orchestration' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>协议载体</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>P0-6 不引入执行框架·思想化约束</td></tr><tr><th>决策单元</th><td>团队编排协议·按需实例化</td></tr></table></div>
+</div>
+<div class="card" id="expertteam">
+  <div class="card-head"><span class="form-badge">ExpertTeam</span><b>expertteam:multi-agent-orchestrator</b>
+  <span class="status warn">协议载体</span></div>
+  <div class="card-desc">多Agent团队编排协议（multi-agent-orchestrator）·角色/任务生命周期/交接/审查</div>
+  <div class="card-use">💡 怎么用：自然语言触发 <a href="javascript:void(0)" onclick="document.getElementById('d-expertteam-multi-agent-orchestrator').style.display=document.getElementById('d-expertteam-multi-agent-orchestrator').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-expertteam-multi-agent-orchestrator' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>协议载体</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>P0-6 不引入执行框架·思想化约束</td></tr><tr><th>决策单元</th><td>团队编排协议·按需实例化</td></tr></table></div>
+</div>
+<div class="card" id="automation">
+  <div class="card-head"><span class="form-badge">Automation</span><b>automation:automation-178573904</b>
+  <span class="status ok">ACTIVE</span></div>
+  <div class="card-desc">自动化任务（IPC日报自动推送·WEEKDAY 8:45）</div>
+  <div class="card-use">💡 怎么用：自动运行（WEEKDAY 8:45）·无需操作 <a href="javascript:void(0)" onclick="document.getElementById('d-automation-automation-178573904').style.display=document.getElementById('d-automation-automation-178573904').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-automation-automation-178573904' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>ACTIVE</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>冲突窗口治理</td></tr><tr><th>决策单元</th><td>automation_schedule.json DAG 调度</td></tr></table></div>
+</div>
+<div class="card" id="automation">
+  <div class="card-head"><span class="form-badge">Automation</span><b>automation:automation-178573909</b>
+  <span class="status ok">ACTIVE</span></div>
+  <div class="card-desc">自动化任务（Q博士·DAM N1 持续感知（文件变化监控）·DAILY 10:00）</div>
+  <div class="card-use">💡 怎么用：自动运行（DAILY 10:00）·无需操作 <a href="javascript:void(0)" onclick="document.getElementById('d-automation-automation-178573909').style.display=document.getElementById('d-automation-automation-178573909').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-automation-automation-178573909' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>ACTIVE</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>冲突窗口治理</td></tr><tr><th>决策单元</th><td>automation_schedule.json DAG 调度</td></tr></table></div>
+</div>
+<div class="card" id="automation">
+  <div class="card-head"><span class="form-badge">Automation</span><b>automation:automation-178573910</b>
+  <span class="status ok">ACTIVE</span></div>
+  <div class="card-desc">自动化任务（Q博士·周初外部情报与对齐（采集+吸收+反哺+便携版对齐）·WEEKLY MON 11:00）</div>
+  <div class="card-use">💡 怎么用：自动运行（WEEKLY MON 11:00）·无需操作 <a href="javascript:void(0)" onclick="document.getElementById('d-automation-automation-178573910').style.display=document.getElementById('d-automation-automation-178573910').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-automation-automation-178573910' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>ACTIVE</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>冲突窗口治理</td></tr><tr><th>决策单元</th><td>automation_schedule.json DAG 调度</td></tr></table></div>
+</div>
+<div class="card" id="automation">
+  <div class="card-head"><span class="form-badge">Automation</span><b>automation:automation-178573922</b>
+  <span class="status ok">ACTIVE</span></div>
+  <div class="card-desc">自动化任务（Q博士·周度复盘（跨空间扫描·loop345）·WEEKLY SUN 21:00）</div>
+  <div class="card-use">💡 怎么用：自动运行（WEEKLY SUN 21:00）·无需操作 <a href="javascript:void(0)" onclick="document.getElementById('d-automation-automation-178573922').style.display=document.getElementById('d-automation-automation-178573922').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-automation-automation-178573922' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>ACTIVE</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>冲突窗口治理</td></tr><tr><th>决策单元</th><td>automation_schedule.json DAG 调度</td></tr></table></div>
+</div>
+<div class="card" id="automation">
+  <div class="card-head"><span class="form-badge">Automation</span><b>automation:automation-178573911</b>
+  <span class="status ok">ACTIVE</span></div>
+  <div class="card-desc">自动化任务（Q博士·周治·深度代谢（前台切片·含代谢度量）·WEEKLY SUN 22:00）</div>
+  <div class="card-use">💡 怎么用：自动运行（WEEKLY SUN 22:00）·无需操作 <a href="javascript:void(0)" onclick="document.getElementById('d-automation-automation-178573911').style.display=document.getElementById('d-automation-automation-178573911').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-automation-automation-178573911' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>ACTIVE</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>冲突窗口治理</td></tr><tr><th>决策单元</th><td>automation_schedule.json DAG 调度</td></tr></table></div>
+</div>
+<div class="card" id="automation">
+  <div class="card-head"><span class="form-badge">Automation</span><b>automation:automation-178573912</b>
+  <span class="status ok">ACTIVE</span></div>
+  <div class="card-desc">自动化任务（Q博士·每日治理（前台切片·R17/R27 门禁·10 批）·DAILY 23:00）</div>
+  <div class="card-use">💡 怎么用：自动运行（DAILY 23:00）·无需操作 <a href="javascript:void(0)" onclick="document.getElementById('d-automation-automation-178573912').style.display=document.getElementById('d-automation-automation-178573912').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-automation-automation-178573912' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>ACTIVE</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>冲突窗口治理</td></tr><tr><th>决策单元</th><td>automation_schedule.json DAG 调度</td></tr></table></div>
+</div>
+<div class="card" id="automation">
+  <div class="card-head"><span class="form-badge">Automation</span><b>automation:automation-178775381</b>
+  <span class="status ok">ACTIVE</span></div>
+  <div class="card-desc">自动化任务（Q博士·竞品实时反哺周度监测·WEEKLY SUN 23:00）</div>
+  <div class="card-use">💡 怎么用：自动运行（WEEKLY SUN 23:00）·无需操作 <a href="javascript:void(0)" onclick="document.getElementById('d-automation-automation-178775381').style.display=document.getElementById('d-automation-automation-178775381').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-automation-automation-178775381' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>ACTIVE</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>冲突窗口治理</td></tr><tr><th>决策单元</th><td>automation_schedule.json DAG 调度</td></tr></table></div>
+</div>
+<div class="card" id="automation">
+  <div class="card-head"><span class="form-badge">Automation</span><b>automation:automation-178611295</b>
+  <span class="status ok">ACTIVE</span></div>
+  <div class="card-desc">自动化任务（Q博士·记忆自愈巡检（L0-L4+L1.5）·WEEKLY SAT 11:30）</div>
+  <div class="card-use">💡 怎么用：自动运行（WEEKLY SAT 11:30）·无需操作 <a href="javascript:void(0)" onclick="document.getElementById('d-automation-automation-178611295').style.display=document.getElementById('d-automation-automation-178611295').style.display=='none'?'table':'none'">详情</a></div>
+  <div class='detail' id='d-automation-automation-178611295' style='display:none'><table><tr><th>信任</th><td>未评估</td></tr><tr><th>健康</th><td>ACTIVE</td></tr><tr><th>审计</th><td>0</td></tr><tr><th>跨空间影响</th><td>0</td></tr><tr><th>反指示</th><td>冲突窗口治理</td></tr><tr><th>决策单元</th><td>automation_schedule.json DAG 调度</td></tr></table></div>
+</div>
+</div>
+<div class="sub" style="margin-top:20px">怎么用：在任何对话里说「用 Q博士 查/看/找 XX」即可触发对应能力（qdr-bridge 路由）。治理字段点卡片「详情」查看。</div>
+</body></html>

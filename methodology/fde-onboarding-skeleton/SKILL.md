@@ -7,6 +7,10 @@ usage_class: 方法类
 reuse_depth: agnostic
 publish_face: public
 distribute_external: yes
+agent_created: true
+layer: 叶·业务执行
+task_type: 接入骨架
+trigger_policy: none
 ---
 # FDE 接入五章骨架
 

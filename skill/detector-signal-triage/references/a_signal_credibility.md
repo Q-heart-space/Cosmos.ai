@@ -6,7 +6,7 @@
 
 ### ①b 实证（2026-09-07·判据字面化 → 假红·RC-058）
 
-`standard_bridge` v1.2 新增制品版本校验 `_skill_version_ok`，正则为 `^version:\s*([0-9][0-9A-Za-z.\-]*)`——**字面匹配**裸露值形态。而 SKILL.md frontmatter 中 `version: "2.0.0"`（带引号）是 YAML 合法写法，**语义等价但字面不同** → apq-marketing-copy / apq-platform-content / fae-knowledge-base 三项被误报「SKILL.md frontmatter 无 version」。全量实测 63 个 SKILL.md：带引号 3 / 不带 60 / 无 version 0⇒ **误报率 4.8%，真红为 0**。修复：正则两侧容纳可选引号且**引号置于捕获组外**（`^version:\s*["']?([0-9][0-9A-Za-z.\-]*)["']?`）。
+`standard_bridge` v1.2 新增制品版本校验 `_skill_version_ok`，正则为 `^version:\s*([0-9][0-9A-Za-z.\-]*)`——**字面匹配**裸露值形态。而 SKILL.md frontmatter 中 `version: "2.0.0"`（带引号）是 YAML 合法写法，**语义等价但字面不同** → product-marketing-copy / platform-content-copy / fae-knowledge-base 三项被误报「SKILL.md frontmatter 无 version」。全量实测 63 个 SKILL.md：带引号 3 / 不带 60 / 无 version 0⇒ **误报率 4.8%，真红为 0**。修复：正则两侧容纳可选引号且**引号置于捕获组外**（`^version:\s*["']?([0-9][0-9A-Za-z.\-]*)["']?`）。
 
 > ⚠️ **背景**：该假红是在修 RC-054「假通电」（守卫被永假分支 gate→零执行）时**一并引入**的——**修假绿的同一轮里最易造假红**。查重裁决：假红非新概念，归**反模式 #63 新判例**（值书写形态维），术语表 #309 已据此补「对称风险」警示，**不新增术语编号**。
 

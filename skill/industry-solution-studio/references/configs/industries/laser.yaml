@@ -1,0 +1,16 @@
+# 激光行业配置 v1.0（2026-12-28·取自 激光行业 内部版 v3.5 正文常用术语）
+id: laser
+name: 激光
+family: discrete_mfg
+detect:
+  - "APQ-IPC-LAS"
+  - "激光行业解决方案"
+required:
+  glossary: "## 术语与缩写"
+  appendix_index: "📎 附录索引"
+  min_appendix: 6
+tiers: []
+terms: [IPC, aDoor, 上位机, 控制卡, 振镜, 切割, 焊接, 打标, 运动控制, EtherCAT, PoE, HMI]
+metrics:
+  unit: 万元
+  period: "2025-2026"

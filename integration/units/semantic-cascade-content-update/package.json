@@ -1,9 +1,15 @@
 {
   "name": "semantic-cascade-content-update",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "form": "protocol",
-  "description": "Portable contract for semantic impact analysis, content-level propagation, consumer readback, and rollback receipts.",
+  "description": "改一处、全链跟上：影响面分析与内容级更新的可移植契约（含消费者回读与回滚回执）。",
   "license": "MIT",
+  "homepage": "https://github.com/Q-heart-space/qdoctor-governance",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Q-heart-space/qdoctor-governance.git",
+    "directory": "products/公开库/integration/units/semantic-cascade-content-update"
+  },
   "qdr": {
     "status": "contract_ready",
     "source": "qdr-governance-infrastructure",
@@ -13,6 +19,15 @@
       "schema/change-event.schema.json",
       "schema/cascade-plan.schema.json",
       "schema/consumer-receipt.schema.json"
-    ]
+    ],
+    "publish_face": "public",
+    "owner": "跨宿主域",
+    "compat": {
+      "dsh": "none",
+      "workbuddy": "none",
+      "codex": "none",
+      "hermes": "none",
+      "mcp": "none"
+    }
   }
 }

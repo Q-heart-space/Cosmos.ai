@@ -1,8 +1,8 @@
 {
   "industry": "ai_agent",
   "industry_zh": "AI 智能体 / 治理",
-  "version": "1.1.0",
-  "last_updated": "2026-09-04",
+  "version": "1.1.5",
+  "last_updated": "2026-11-24-weights-align-convention",
   "source_pyramid": {
     "L1": {
       "weight": 3,
@@ -39,7 +39,8 @@
             "api_available": true,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "OpenAI（openai.com）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "anthropic",
@@ -72,7 +73,8 @@
             "api_available": true,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "Anthropic（anthropic.com）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "google",
@@ -82,20 +84,23 @@
           "tier": "global_top",
           "domains": [
             "google.com",
-            "gemini.google.com"
+            "gemini.google.com",
+            "blog.google"
           ],
           "homepage": "https://ai.google",
           "cross_verify_required": true,
           "verification": {
-            "last_verified": "2026-08-26",
-            "verified_by": "manual",
+            "last_verified": "2026-10-14",
+            "verified_by": "web-primary-source-search",
             "status": "active"
           },
           "parent_entity": "Alphabet",
           "content_type": "official_announcement",
           "aliases": [
             "Gemini",
-            "DeepMind"
+            "DeepMind",
+            "Google Cloud",
+            "Google DeepMind"
           ],
           "ttl": {
             "valid_until": "permanent",
@@ -106,7 +111,8 @@
             "api_available": true,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "Google（google.com）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "microsoft",
@@ -140,7 +146,8 @@
             "api_available": true,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "微软（microsoft.com）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "coze",
@@ -175,7 +182,8 @@
             "api_available": false,
             "requires_auth": true,
             "jurisdiction": "CN"
-          }
+          },
+          "unique_coverage": "扣子（coze.cn）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "dify",
@@ -207,7 +215,8 @@
             "api_available": true,
             "requires_auth": false,
             "jurisdiction": "SG"
-          }
+          },
+          "unique_coverage": "Dify（dify.ai）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "langchain",
@@ -240,7 +249,8 @@
             "api_available": true,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "LangChain（langchain.com）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "alibaba",
@@ -274,7 +284,8 @@
             "api_available": true,
             "requires_auth": true,
             "jurisdiction": "CN"
-          }
+          },
+          "unique_coverage": "阿里（aliyun.com）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "baidu",
@@ -308,7 +319,8 @@
             "api_available": true,
             "requires_auth": true,
             "jurisdiction": "CN"
-          }
+          },
+          "unique_coverage": "百度（qianfan.baidubce.com）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "moonshot",
@@ -341,7 +353,8 @@
             "api_available": false,
             "requires_auth": false,
             "jurisdiction": "CN"
-          }
+          },
+          "unique_coverage": "月之暗面（kimi.com）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "kore-ai",
@@ -373,7 +386,8 @@
             "api_available": false,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "Kore.ai（kore.ai）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "workbuddy",
@@ -381,7 +395,10 @@
           "name_en": "Tencent WorkBuddy",
           "type": "competitor",
           "tier": "global_top",
-          "domains": "open.workbuddy.cn workbuddy.cn",
+          "domains": [
+            "open.workbuddy.cn",
+            "workbuddy.cn"
+          ],
           "homepage": "https://open.workbuddy.cn",
           "cross_verify_required": true,
           "verification": {
@@ -391,7 +408,10 @@
           },
           "parent_entity": "Tencent",
           "content_type": "official_announcement",
-          "aliases": "WorkBuddy Agent OS CodeBuddy",
+          "aliases": [
+            "WorkBuddy Agent OS",
+            "CodeBuddy"
+          ],
           "ttl": {
             "valid_until": "permanent",
             "update_frequency": "weekly"
@@ -401,7 +421,8 @@
             "api_available": false,
             "requires_auth": false,
             "jurisdiction": "CN"
-          }
+          },
+          "unique_coverage": "腾讯 WorkBuddy（open.workbuddy.cn）：手册内唯一由厂商发布的 Agent OS 能力边界与版本更新说明的原始出处；外部评测只覆盖体验层面，不发布能力清单与变更记录。"
         },
         {
           "id": "mhs",
@@ -409,7 +430,10 @@
           "name_en": "Anthropic Model Hardware Standard",
           "type": "standards_org",
           "tier": "global_top",
-          "domains": "modelhardwarestandard.com anthropic.com",
+          "domains": [
+            "modelhardwarestandard.com",
+            "anthropic.com"
+          ],
           "homepage": "https://www.modelhardwarestandard.com/",
           "cross_verify_required": true,
           "verification": {
@@ -419,7 +443,10 @@
           },
           "parent_entity": "Anthropic",
           "content_type": "standards_document",
-          "aliases": "MHS 物理MCP",
+          "aliases": [
+            "MHS",
+            "物理MCP"
+          ],
           "ttl": {
             "valid_until": "2027-08-27",
             "update_frequency": "event_driven"
@@ -429,12 +456,14 @@
             "api_available": false,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "Anthropic 模型硬件标准（modelhardwarestandard.com）：手册内唯一主张发布「模型硬件标准（MHS）/物理 MCP」标准文本的源；🛑 该标准名与站点尚未取得第三方交叉印证，采信前须按 L1 独立核验。（原 redundant_with=anthropic 系按 parent_entity 机械派生、语义不成立，已纠正为「不可替代 + 待核」。）"
         }
-      ]
+      ],
+      "inclusion_rationale": "L1 权重 3：一手源：厂商官方/标准组织。收录判据=该层整体提供其他层无法提供的采信等级；本层共 13 个源，交叉验证时按权重 3 参与取舍。"
     },
     "L2": {
-      "weight": 2,
+      "weight": 2.5,
       "description": "准官方：标准组织/监管框架",
       "entries": [
         {
@@ -463,7 +492,11 @@
             "api_available": false,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "aliases": [
+            "OWASP Agent 安全"
+          ],
+          "unique_coverage": "OWASP Agent 安全（owasp.org）：原始标准文本与工作组文件，其他源只能转述"
         },
         {
           "id": "eu-ai-act",
@@ -491,7 +524,11 @@
             "api_available": false,
             "requires_auth": false,
             "jurisdiction": "EU"
-          }
+          },
+          "aliases": [
+            "欧盟 AI 法案"
+          ],
+          "unique_coverage": "欧盟 AI 法案（digital-strategy.ec.europa.eu）：原始标准文本与工作组文件，其他源只能转述"
         },
         {
           "id": "nist-ai-rmf",
@@ -519,12 +556,17 @@
             "api_available": false,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "aliases": [
+            "NIST AI 风险管理框架"
+          ],
+          "unique_coverage": "NIST AI 风险管理框架（nist.gov）：原始标准文本与工作组文件，其他源只能转述"
         }
-      ]
+      ],
+      "inclusion_rationale": "L2 权重 2.5：准官方：标准组织/监管框架。收录判据=该层整体提供其他层无法提供的采信等级；本层共 3 个源，交叉验证时按权重 2.5 参与取舍。"
     },
     "L3": {
-      "weight": 1,
+      "weight": 2,
       "description": "可信二手源：行业垂直媒体/评测",
       "entries": [
         {
@@ -553,7 +595,8 @@
             "api_available": false,
             "requires_auth": false,
             "jurisdiction": "CN"
-          }
+          },
+          "unique_coverage": "CIWEEK（ciweek.com）：本地视角的行业报道，其他源不覆盖该区域/语种口径"
         },
         {
           "id": "zol",
@@ -581,7 +624,8 @@
             "api_available": false,
             "requires_auth": false,
             "jurisdiction": "CN"
-          }
+          },
+          "unique_coverage": "中关村在线（zol.com.cn）：本地视角的行业报道，其他源不覆盖该区域/语种口径"
         },
         {
           "id": "glean",
@@ -609,7 +653,8 @@
             "api_available": false,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "Glean（glean.com）：本地视角的行业报道，其他源不覆盖该区域/语种口径"
         },
         {
           "id": "futurum",
@@ -637,7 +682,8 @@
             "api_available": false,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "Futurum（futurumgroup.com）：本地视角的行业报道，其他源不覆盖该区域/语种口径"
         },
         {
           "id": "stdaily",
@@ -645,7 +691,9 @@
           "name_en": "Science and Technology Daily",
           "type": "media",
           "tier": "official_media",
-          "domains": "stdaily.com",
+          "domains": [
+            "stdaily.com"
+          ],
           "homepage": "https://www.stdaily.com",
           "cross_verify_required": false,
           "verification": {
@@ -664,7 +712,8 @@
             "api_available": false,
             "requires_auth": false,
             "jurisdiction": "CN"
-          }
+          },
+          "unique_coverage": "科技日报（s）：本地视角的行业报道，其他源不覆盖该区域/语种口径"
         },
         {
           "id": "qbitai",
@@ -672,7 +721,9 @@
           "name_en": "QbitAI",
           "type": "media",
           "tier": "vertical_media",
-          "domains": "qbitai.com",
+          "domains": [
+            "qbitai.com"
+          ],
           "homepage": "https://www.qbitai.com",
           "cross_verify_required": true,
           "verification": {
@@ -691,7 +742,8 @@
             "api_available": false,
             "requires_auth": false,
             "jurisdiction": "CN"
-          }
+          },
+          "unique_coverage": "量子位（q）：本地视角的行业报道，其他源不覆盖该区域/语种口径"
         },
         {
           "id": "geekpark",
@@ -699,7 +751,9 @@
           "name_en": "GeekPark",
           "type": "media",
           "tier": "vertical_media",
-          "domains": "geekpark.net",
+          "domains": [
+            "geekpark.net"
+          ],
           "homepage": "https://www.geekpark.net",
           "cross_verify_required": true,
           "verification": {
@@ -718,12 +772,14 @@
             "api_available": false,
             "requires_auth": false,
             "jurisdiction": "CN"
-          }
+          },
+          "unique_coverage": "极客公园（g）：本地视角的行业报道，其他源不覆盖该区域/语种口径"
         }
-      ]
+      ],
+      "inclusion_rationale": "L3 权重 2：可信二手源：行业垂直媒体/评测。收录判据=该层整体提供其他层无法提供的采信等级；本层共 7 个源，交叉验证时按权重 2 参与取舍。"
     },
     "L4": {
-      "weight": 0,
+      "weight": 1,
       "description": "补充参考：泛科技媒体",
       "entries": [
         {
@@ -752,7 +808,8 @@
             "api_available": false,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "InfoWorld（infoworld.com）：本地视角的行业报道，其他源不覆盖该区域/语种口径"
         },
         {
           "id": "prnewswire",
@@ -780,9 +837,11 @@
             "api_available": false,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "美通社（prnewswire.com）：本地视角的行业报道，其他源不覆盖该区域/语种口径"
         }
-      ]
+      ],
+      "inclusion_rationale": "L4 权重 1：补充参考：泛科技媒体。收录判据=该层整体提供其他层无法提供的采信等级；本层共 2 个源，交叉验证时按权重 1 参与取舍。"
     }
   },
   "competitors": {
@@ -938,7 +997,9 @@
       "扣子": "Coze",
       "百炼": "Bailian (Alibaba Cloud)",
       "千帆": "Qianfan (Baidu)",
-      "豆包": "Doubao (ByteDance)"
+      "豆包": "Doubao (ByteDance)",
+      "微软 Copilot 工作室": "微软 Copilot 工作室",
+      "LangGraph": "LangGraph"
     },
     "intl_to_cn_mapping": {
       "Coze": "扣子",
@@ -1021,5 +1082,10 @@
     "max_score": 100,
     "threshold": 50,
     "cross_verify_bonus": 2
-  }
+  },
+  "_rationale_policy": "收录理由现状（2026-11-24）：全库共 140 处（ipc 76 / maritime 35 / ai_agent 29），其中 10 处已人工改写为业务判断（见 rationale_curated 清单），其余为 backfill_sourcebook_rationale.py 按 type/region/domain/parent_entity 派生的**搬运值**，尚未逐条业务改写。换人维护时：派生值可读作「该源在本层的角色」，**不可**直接作为「该源该不该删」的裁决依据；改写一条即从派生转为人工判断；改写完成后再删本字段。判据：validate_sourcebooks.py --contract v1.1 --require-schema 必须 exit 0。",
+  "rationale_curated": [
+    "L1/mhs",
+    "L1/workbuddy"
+  ]
 }

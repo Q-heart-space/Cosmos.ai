@@ -1,0 +1,15 @@
+id: maritime
+name: 海事
+family: marine
+detect:
+  - "APQ-IPC-MAR"
+  - "海事行业解决方案"
+required:
+  glossary: "## 术语与缩写"
+  appendix_index: "📎 附录索引"
+  min_appendix: 6
+tiers: [M1, M2, M3]
+terms: [IPC, M1, M2, M3, aDoor, ECDIS, IEC 60945, DNV, CCS, N3, T1, T2, T3, HMI, S-100]
+metrics:
+  unit: 万元
+  period: "2025-2026"

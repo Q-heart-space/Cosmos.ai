@@ -1,0 +1,21 @@
+{
+  "_comment": "Hermes MCP template; render ${PYTHON}, ${PLATFORM_CONFIG_DIR}, ${QDR_ROOT} for this machine, then merge qdr into config.yaml mcp_servers and authorize the host.",
+  "qdr": {
+    "type": "stdio",
+    "command": "${PYTHON}",
+    "args": [
+      "${PLATFORM_CONFIG_DIR}/qdr_mcp_proxy.py"
+    ],
+    "env": {
+      "PYTHONUTF8": "1",
+      "PYTHONIOENCODING": "utf-8",
+      "QDR_ROOT": "${QDR_ROOT}",
+      "QDR_HOME": "${QDR_ROOT}",
+      "QDR_CALLER": "hermes:mcp",
+      "QDR_MCP_HOST_KEY": "Hermes",
+      "QDR_HOST_ID": "hermes",
+      "QDR_MCP_CLIENT_NAME": "Hermes",
+      "QDR_HOST_ADAPTER_ISSUER": "hermes-mcp-adapter"
+    }
+  }
+}

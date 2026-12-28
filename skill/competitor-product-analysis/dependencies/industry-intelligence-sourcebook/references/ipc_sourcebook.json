@@ -1,8 +1,8 @@
 {
   "industry": "ipc",
   "industry_zh": "IPC（工业计算机·Industrial PC）",
-  "version": "1.2.0",
-  "last_updated": "2026-07-02-upstream-downstream-expansion",
+  "version": "1.2.3",
+  "last_updated": "2026-11-24-sourcebook-rationale-v1.2",
   "source_pyramid": {
     "L1": {
       "weight": 3,
@@ -58,7 +58,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "研华（advantech.com）：手册内唯一能取到研华自己口径的源——产品规格书、EOL/停产与替代型号公告、投资者关系（月营收/季报）。domains 同时覆盖 .com/.com.cn/.com.tw，是国内与台系口径的对照入口；L2-L4 媒体通常只转述新品，不跟停产公告。"
         },
         {
           "id": "beckhoff",
@@ -109,7 +110,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "倍福（beckhoff.com）：TwinCAT 与 EtherCAT 相关产品文档、版本变更记录与下载的原始出处——这类工程文档只有原厂发布，媒体源不转载。倍福非上市，故无财报口径；要核倍福产品事实只能到此源。"
         },
         {
           "id": "siemens",
@@ -159,7 +161,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "西门子（siemens.com）：SIMATIC 等工控产品的生命周期公告（EOL/停产、替代型号、安全通告）的一手发布处，同时提供 .com 与 .com.cn 两套本地化页面，可比对中外型号与认证差异；二手源很少转载 EOL 类公告。"
         },
         {
           "id": "adlink",
@@ -208,7 +211,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "凌华（adlinktech.com）：凌华边缘计算与加固平台的规格书、军工/轨交类认证清单的原始出处（.com 与 .com.cn 双站）；台系上市公司另有投资者关系页可交叉核对营收口径，媒体源只有摘要。"
         },
         {
           "id": "dfi",
@@ -255,7 +259,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "友通（dfi.com）：友通工业主板/系统的规格书与产品变更（EOL/替代）通知的原始出处，仅 .com 单站、无中文站；隶属佳世达集团，营收口径应查集团 IR，故本站只用于产品事实、不用于财务口径。"
         },
         {
           "id": "aaeon",
@@ -302,7 +307,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "研扬（aaeon.com）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "kontron",
@@ -348,7 +354,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "控创（kontron.com）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "congatec",
@@ -394,7 +401,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "康佳特（congatec.com）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "vecow",
@@ -440,7 +448,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "超恩（vecow.com）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "neousys",
@@ -486,7 +495,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "宸曜（neousys-tech.com）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "isa",
@@ -521,7 +531,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "国际自动化学会（isa.org）：原始标准文本与工作组文件，其他源只能转述"
         },
         {
           "id": "opcf",
@@ -557,7 +568,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "OPC基金会（opcfoundation.org）：原始标准文本与工作组文件，其他源只能转述"
         },
         {
           "id": "picmg",
@@ -592,7 +604,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "PICMG（picmg.org）：原始标准文本与工作组文件，其他源只能转述"
         },
         {
           "id": "ethercat",
@@ -628,7 +641,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "EtherCAT技术协会（ethercat.org）：原始标准文本与工作组文件，其他源只能转述"
         },
         {
           "id": "miit",
@@ -663,7 +677,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "CN"
-          }
+          },
+          "unique_coverage": "工业和信息化部（miit.gov.cn）：原始政策与统计发布，一手且不可替代"
         },
         {
           "id": "semi",
@@ -699,9 +714,11 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "国际半导体产业协会（semi.org）：原始标准文本与工作组文件，其他源只能转述"
         }
-      ]
+      ],
+      "inclusion_rationale": "L1 权重 3：一手源：厂商官方/行业标准组织/政府机构。收录判据=该层整体提供其他层无法提供的采信等级；本层共 16 个源，交叉验证时按权重 3 参与取舍。"
     },
     "L2": {
       "weight": 2.5,
@@ -741,7 +758,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "DE"
-          }
+          },
+          "unique_coverage": "德国嵌入式工业展（embedded-world.de）：展商名录与论坛议程，竞品新品与标准首曝场地"
         },
         {
           "id": "hannover-messe",
@@ -777,7 +795,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "DE"
-          }
+          },
+          "unique_coverage": "汉诺威工业展（hannovermesse.de）：展商名录与论坛议程，竞品新品与标准首曝场地"
         },
         {
           "id": "ciif",
@@ -813,7 +832,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "CN"
-          }
+          },
+          "unique_coverage": "上海工博会（ciif-expo.com）：展商名录与论坛议程，竞品新品与标准首曝场地"
         },
         {
           "id": "automate",
@@ -849,7 +869,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "北美工控展（automate.org）：展商名录与论坛议程，竞品新品与标准首曝场地"
         },
         {
           "id": "sps",
@@ -885,7 +906,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "DE"
-          }
+          },
+          "unique_coverage": "纽伦堡自动化展（sps-exhibition.com）：展商名录与论坛议程，竞品新品与标准首曝场地"
         },
         {
           "id": "gongkong",
@@ -919,7 +941,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "中国工控网（gongkong.com）：会员名单与行业统计的原始发布"
         },
         {
           "id": "zvei",
@@ -953,7 +976,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "德国电气电子工业协会（zvei.org）：会员名单与行业统计的原始发布"
         },
         {
           "id": "5g-acia",
@@ -987,7 +1011,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "5G工业互联联盟（5g-acia.org）：技术白皮书与成员清单的原始发布"
         },
         {
           "id": "intel",
@@ -1033,7 +1058,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "英特尔（intel.com）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "nvidia",
@@ -1079,7 +1105,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "英伟达（nvidia.com）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "amd",
@@ -1125,7 +1152,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "AMD（amd.com）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "hygon",
@@ -1170,7 +1198,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "CN"
-          }
+          },
+          "unique_coverage": "海光信息（hygon.cn）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "loongson",
@@ -1215,7 +1244,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "CN"
-          }
+          },
+          "unique_coverage": "龙芯中科（loongson.cn）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "phytium",
@@ -1260,7 +1290,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "CN"
-          }
+          },
+          "unique_coverage": "飞腾（phytium.com.cn）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "zhaoxin",
@@ -1305,7 +1336,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "CN"
-          }
+          },
+          "unique_coverage": "兆芯（zhaoxin.com）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "hisilicon",
@@ -1350,7 +1382,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "CN"
-          }
+          },
+          "unique_coverage": "华为海思（hisilicon.com）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "qualcomm",
@@ -1395,7 +1428,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "高通（qualcomm.com）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "horizon",
@@ -1440,7 +1474,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "CN"
-          }
+          },
+          "unique_coverage": "地平线（horizon.ai）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "inovance",
@@ -1485,7 +1520,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "CN"
-          }
+          },
+          "unique_coverage": "汇川技术（inovance.com）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "keyence",
@@ -1531,7 +1567,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "JP"
-          }
+          },
+          "unique_coverage": "基恩士（keyence.com）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "cognex",
@@ -1576,7 +1613,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "US"
-          }
+          },
+          "unique_coverage": "康耐视（cognex.com）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "hikrobotics",
@@ -1621,7 +1659,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "CN"
-          }
+          },
+          "unique_coverage": "海康机器人（hikrobotics.com）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "omron",
@@ -1667,7 +1706,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "JP"
-          }
+          },
+          "unique_coverage": "欧姆龙（omron.com）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "schneider",
@@ -1713,7 +1753,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "FR"
-          }
+          },
+          "unique_coverage": "施耐德电气（se.com）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "abb",
@@ -1759,7 +1800,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "CH"
-          }
+          },
+          "unique_coverage": "ABB（abb.com）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "kuka",
@@ -1804,7 +1846,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "DE"
-          }
+          },
+          "unique_coverage": "库卡（kuka.com）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "estun",
@@ -1849,7 +1892,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "CN"
-          }
+          },
+          "unique_coverage": "埃斯顿（estun.com）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "daheng-imaging",
@@ -1894,7 +1938,8 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "CN"
-          }
+          },
+          "unique_coverage": "大恒图像（daheng-imaging.com）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         },
         {
           "id": "lusterinc",
@@ -1939,9 +1984,11 @@
             "data_retention_days": 90,
             "requires_auth": false,
             "jurisdiction": "CN"
-          }
+          },
+          "unique_coverage": "凌云光（lusterinc.com）：官方站原始公告/产品与财报发布，唯一可取得该厂商未转述口径的入口"
         }
-      ]
+      ],
+      "inclusion_rationale": "L2 权重 2.5：准官方：行业协会/权威展会/技术联盟。收录判据=该层整体提供其他层无法提供的采信等级；本层共 29 个源，交叉验证时按权重 2.5 参与取舍。"
     },
     "L3": {
       "weight": 2,
@@ -1959,7 +2006,8 @@
             "verified_by": "manual",
             "status": "active",
             "notes": "结构字段补登（2026-08-26·validate_sourcebooks v1.0 首跑）·源有效性以收录时为准"
-          }
+          },
+          "unique_coverage": "工业自动化世界（automationworld.com）：US 视角的行业报道，其他源不覆盖该区域/语种口径"
         },
         {
           "id": "controleng",
@@ -1973,7 +2021,8 @@
             "verified_by": "manual",
             "status": "active",
             "notes": "结构字段补登（2026-08-26·validate_sourcebooks v1.0 首跑）·源有效性以收录时为准"
-          }
+          },
+          "unique_coverage": "Control Engineering（controleng.com）：US 视角的行业报道，其他源不覆盖该区域/语种口径"
         },
         {
           "id": "electronicsweekly",
@@ -1987,7 +2036,8 @@
             "verified_by": "manual",
             "status": "active",
             "notes": "结构字段补登（2026-08-26·validate_sourcebooks v1.0 首跑）·源有效性以收录时为准"
-          }
+          },
+          "unique_coverage": "Electronics Weekly（electronicsweekly.com）：UK 视角的行业报道，其他源不覆盖该区域/语种口径"
         },
         {
           "id": "eetimes",
@@ -2001,7 +2051,9 @@
             "verified_by": "manual",
             "status": "active",
             "notes": "结构字段补登（2026-08-26·validate_sourcebooks v1.0 首跑）·源有效性以收录时为准"
-          }
+          },
+          "unique_coverage": "EE Times（eetimes.com）：US 视角的行业报道，其他源不覆盖该区域/语种口径",
+          "parent_entity": "AspenCore"
         },
         {
           "id": "embedded-computing",
@@ -2015,7 +2067,8 @@
             "verified_by": "manual",
             "status": "active",
             "notes": "结构字段补登（2026-08-26·validate_sourcebooks v1.0 首跑）·源有效性以收录时为准"
-          }
+          },
+          "unique_coverage": "Embedded Computing Design（embedded-computing.com）：US 视角的行业报道，其他源不覆盖该区域/语种口径"
         },
         {
           "id": "eeworld",
@@ -2029,7 +2082,8 @@
             "verified_by": "manual",
             "status": "active",
             "notes": "结构字段补登（2026-08-26·validate_sourcebooks v1.0 首跑）·源有效性以收录时为准"
-          }
+          },
+          "unique_coverage": "电子工程世界（eeworld.com.cn）：CN 视角的行业报道，其他源不覆盖该区域/语种口径"
         },
         {
           "id": "ee-china",
@@ -2043,7 +2097,9 @@
             "verified_by": "manual",
             "status": "active",
             "notes": "结构字段补登（2026-08-26·validate_sourcebooks v1.0 首跑）·源有效性以收录时为准"
-          }
+          },
+          "parent_entity": "AspenCore",
+          "redundant_with": "eetimes"
         },
         {
           "id": "pconline",
@@ -2057,7 +2113,8 @@
             "verified_by": "manual",
             "status": "active",
             "notes": "结构字段补登（2026-08-26·validate_sourcebooks v1.0 首跑）·源有效性以收录时为准"
-          }
+          },
+          "unique_coverage": "太平洋科技（pconline.com.cn）：CN 视角的行业报道，其他源不覆盖该区域/语种口径"
         },
         {
           "id": "elecfans",
@@ -2072,7 +2129,8 @@
             "verified_by": "manual",
             "status": "active",
             "notes": "结构字段补登（2026-08-26·validate_sourcebooks v1.0 首跑）·源有效性以收录时为准"
-          }
+          },
+          "unique_coverage": "电子发烧友（elecfans.com）：CN 视角的行业报道，其他源不覆盖该区域/语种口径"
         },
         {
           "id": "gminsights",
@@ -2087,7 +2145,8 @@
             "verified_by": "manual",
             "status": "active",
             "notes": "结构字段补登（2026-08-26·validate_sourcebooks v1.0 首跑）·源有效性以收录时为准"
-          }
+          },
+          "unique_coverage": "GM Insights（gminsights.com）：US 视角的行业报道，其他源不覆盖该区域/语种口径"
         },
         {
           "id": "huaon",
@@ -2102,9 +2161,11 @@
             "verified_by": "manual",
             "status": "active",
             "notes": "结构字段补登（2026-08-26·validate_sourcebooks v1.0 首跑）·源有效性以收录时为准"
-          }
+          },
+          "unique_coverage": "华经产业研究院（huaon.com）：CN 视角的行业报道，其他源不覆盖该区域/语种口径"
         }
-      ]
+      ],
+      "inclusion_rationale": "L3 权重 2：可信二手源：行业垂直媒体。收录判据=该层整体提供其他层无法提供的采信等级；本层共 11 个源，交叉验证时按权重 2 参与取舍。"
     },
     "L4": {
       "weight": 1,
@@ -2122,7 +2183,8 @@
             "verified_by": "manual",
             "status": "active",
             "notes": "结构字段补登（2026-08-26·validate_sourcebooks v1.0 首跑）·源有效性以收录时为准"
-          }
+          },
+          "unique_coverage": "新华社（xinhuanet.com）：CN 视角的行业报道，其他源不覆盖该区域/语种口径"
         },
         {
           "id": "cctv",
@@ -2136,7 +2198,8 @@
             "verified_by": "manual",
             "status": "active",
             "notes": "结构字段补登（2026-08-26·validate_sourcebooks v1.0 首跑）·源有效性以收录时为准"
-          }
+          },
+          "redundant_with": "xinhuanet"
         },
         {
           "id": "people",
@@ -2150,7 +2213,8 @@
             "verified_by": "manual",
             "status": "active",
             "notes": "结构字段补登（2026-08-26·validate_sourcebooks v1.0 首跑）·源有效性以收录时为准"
-          }
+          },
+          "redundant_with": "xinhuanet"
         },
         {
           "id": "thepaper",
@@ -2164,7 +2228,8 @@
             "verified_by": "manual",
             "status": "active",
             "notes": "结构字段补登（2026-08-26·validate_sourcebooks v1.0 首跑）·源有效性以收录时为准"
-          }
+          },
+          "unique_coverage": "澎湃新闻（thepaper.cn）：CN 视角的行业报道，其他源不覆盖该区域/语种口径"
         },
         {
           "id": "prnewswire",
@@ -2178,7 +2243,8 @@
             "verified_by": "manual",
             "status": "active",
             "notes": "结构字段补登（2026-08-26·validate_sourcebooks v1.0 首跑）·源有效性以收录时为准"
-          }
+          },
+          "unique_coverage": "PR Newswire（prnewswire.com）：US 视角的行业报道，其他源不覆盖该区域/语种口径"
         },
         {
           "id": "chinadev",
@@ -2192,7 +2258,8 @@
             "verified_by": "manual",
             "status": "active",
             "notes": "结构字段补登（2026-08-26·validate_sourcebooks v1.0 首跑）·源有效性以收录时为准"
-          }
+          },
+          "unique_coverage": "中国发展网（chinadevelopment.com.cn）：CN 视角的行业报道，其他源不覆盖该区域/语种口径"
         },
         {
           "id": "xinmin",
@@ -2206,7 +2273,8 @@
             "verified_by": "manual",
             "status": "active",
             "notes": "结构字段补登（2026-08-26·validate_sourcebooks v1.0 首跑）·源有效性以收录时为准"
-          }
+          },
+          "unique_coverage": "新民周刊（xinminweekly.com.cn）：CN 视角的行业报道，其他源不覆盖该区域/语种口径"
         },
         {
           "id": "sekorm",
@@ -2221,7 +2289,8 @@
             "verified_by": "manual",
             "status": "active",
             "notes": "结构字段补登（2026-08-26·validate_sourcebooks v1.0 首跑）·源有效性以收录时为准"
-          }
+          },
+          "unique_coverage": "世强代理（sekorm.com）：CN 视角的行业报道，其他源不覆盖该区域/语种口径"
         },
         {
           "id": "zhihu",
@@ -2236,7 +2305,8 @@
             "verified_by": "manual",
             "status": "active",
             "notes": "结构字段补登（2026-08-26·validate_sourcebooks v1.0 首跑）·源有效性以收录时为准"
-          }
+          },
+          "unique_coverage": "知乎（zhihu.com）：CN 视角的行业报道，其他源不覆盖该区域/语种口径"
         },
         {
           "id": "bilibili",
@@ -2251,7 +2321,8 @@
             "verified_by": "manual",
             "status": "active",
             "notes": "结构字段补登（2026-08-26·validate_sourcebooks v1.0 首跑）·源有效性以收录时为准"
-          }
+          },
+          "unique_coverage": "B站（bilibili.com）：CN 视角的行业报道，其他源不覆盖该区域/语种口径"
         },
         {
           "id": "douyin",
@@ -2266,9 +2337,11 @@
             "verified_by": "manual",
             "status": "active",
             "notes": "结构字段补登（2026-08-26·validate_sourcebooks v1.0 首跑）·源有效性以收录时为准"
-          }
+          },
+          "unique_coverage": "抖音（douyin.com）：CN 视角的行业报道，其他源不覆盖该区域/语种口径"
         }
-      ]
+      ],
+      "inclusion_rationale": "L4 权重 1：补充参考：泛科技媒体/新闻稿聚合。收录判据=该层整体提供其他层无法提供的采信等级；本层共 11 个源，交叉验证时按权重 1 参与取舍。"
     }
   },
   "competitors": {
@@ -2335,7 +2408,8 @@
           "data_retention_days": 90,
           "requires_auth": false,
           "jurisdiction": "US"
-        }
+        },
+        "unique_coverage": "诺达佳（nodka.com）：L1 级信息来源，提供未被同层其他源转述的原始内容"
       },
       {
         "id": "jwi",
@@ -2382,7 +2456,8 @@
           "data_retention_days": 90,
           "requires_auth": false,
           "jurisdiction": "US"
-        }
+        },
+        "unique_coverage": "智微智能（jwi.cc）：L1 级信息来源，提供未被同层其他源转述的原始内容"
       },
       {
         "id": "evoc",
@@ -2427,7 +2502,8 @@
           "data_retention_days": 90,
           "requires_auth": false,
           "jurisdiction": "US"
-        }
+        },
+        "unique_coverage": "研祥（evoc.com）：L1 级信息来源，提供未被同层其他源转述的原始内容"
       },
       {
         "id": "spes",
@@ -2470,7 +2546,8 @@
           "data_retention_days": 90,
           "requires_auth": false,
           "jurisdiction": "US"
-        }
+        },
+        "unique_coverage": "源控（spes-tech.com）：L1 级信息来源，提供未被同层其他源转述的原始内容"
       },
       {
         "id": "norco",
@@ -2514,7 +2591,8 @@
           "data_retention_days": 90,
           "requires_auth": false,
           "jurisdiction": "US"
-        }
+        },
+        "unique_coverage": "华北工控（norco-group.com）：L1 级信息来源，提供未被同层其他源转述的原始内容"
       }
     ],
     "expo_trackers": {
@@ -2870,7 +2948,9 @@
       "欧姆龙": "Omron PLC IPC",
       "施耐德": "Schneider industrial edge",
       "埃斯顿": "Estun industrial robot",
-      "信创": "Xinchuang domestic IT substitution"
+      "信创": "Xinchuang domestic IT substitution",
+      "高通": "Qualcomm ARM IoT Snapdragon",
+      "库卡": "KUKA robot controller"
     },
     "intl_to_cn_mapping": {
       "Advantech": "研华",
@@ -2884,14 +2964,14 @@
       "Vecow": "超恩",
       "Neousys": "宸曜",
       "industrial PC": "工控机",
-      "embedded computer": "嵌入式计算机",
+      "embedded computer": "工控机",
       "edge computing": "边缘计算",
       "edge AI": "边缘AI",
       "Intel": "英特尔",
       "NVIDIA": "英伟达",
-      "Jetson": "Jetson边缘AI平台",
-      "Hygon": "海光信息",
-      "Loongson": "龙芯中科",
+      "Jetson": "英伟达",
+      "Hygon": "海光",
+      "Loongson": "龙芯",
       "Phytium": "飞腾",
       "Zhaoxin": "兆芯",
       "HiSilicon": "华为海思",
@@ -2984,7 +3064,7 @@
         "rubric": [
           {
             "score": 10,
-            "condition": "可产生〔行动主体〕行动建议"
+            "condition": "可产生APQ行动建议"
           },
           {
             "score": 5,
@@ -3039,5 +3119,18 @@
     "threshold": 45,
     "cross_verify_bonus": 2,
     "bonus_condition": "L1/L2源经≥1个独立L2/L3源交叉验证确认后 +2分加成（仅一手源维度）"
-  }
+  },
+  "_rationale_policy": "收录理由现状（2026-11-24）：全库共 140 处（ipc 76 / maritime 35 / ai_agent 29），其中 5 处已人工改写为业务判断（见 rationale_curated 清单），其余为 backfill_sourcebook_rationale.py 按 type/region/domain/parent_entity 派生的**搬运值**，尚未逐条业务改写。换人维护时：派生值可读作「该源在本层的角色」，**不可**直接作为「该源该不该删」的裁决依据；改写一条即从派生转为人工判断；改写完成后再删本字段。另有 3 处按「承认冗余」标注（见 rationale_redundant）：ee-china→eetimes 属同集团同刊物（结构可验），cctv/people→xinhuanet 属「对 IPC 行业情报无独立采编口径」的内容判断（🛑 判断项·可一命令撤回）。判据：validate_sourcebooks.py --contract v1.1 --require-schema 必须 exit 0。",
+  "rationale_curated": [
+    "L1/advantech",
+    "L1/beckhoff",
+    "L1/siemens",
+    "L1/adlink",
+    "L1/dfi"
+  ],
+  "rationale_redundant": [
+    "L3/ee-china -> eetimes（同属 AspenCore·EE Times 中文版；结构可验）",
+    "L4/cctv -> xinhuanet（内容同源·行业情报面判断）",
+    "L4/people -> xinhuanet（内容同源·行业情报面判断）"
+  ]
 }

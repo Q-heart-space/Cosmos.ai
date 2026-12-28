@@ -1,4 +1,4 @@
-# 回归案例 S2：apq-marketing-copy（技能优化空间 · 2026-09-02/03 · 原名 apuqi-marketing-copy）
+# 回归案例 S2：product-marketing-copy（技能优化空间 · 2026-09-02/03 · 原名 apuqi-marketing-copy）
 
 > 用途：skill-review 流程回归基准案例。案例属性：264 行技能；批量文案四类内容；广告法合规。
 
@@ -9,7 +9,7 @@
 - 内置：数据真实性校验（禁编造规格书外参数）+ 广告法合规 + 竞品屏蔽；统一微软雅黑字体 docx
 
 ## 审阅动作
-- 治理判定 + 优化；与 apq-platform-content 职责消歧
+- 治理判定 + 优化；与 platform-content-copy 职责消歧
 
 ## 关键审阅发现
 | 维度 | 发现 | 处置 |

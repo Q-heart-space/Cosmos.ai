@@ -1,0 +1,201 @@
+{
+  "$schema": "qdr.expert_ontology/1",
+  "id": "cross-space-realtime-feedback",
+  "status": "verified",
+  "verified_at": "2026-11-04T17:25:00+08:00",
+  "generated_at": "2026-11-04T06:21:31+00:00",
+  "source": {
+    "skill_md": "SKILL.md",
+    "sha256_prefix": "fa43477c5ad4",
+    "version": "1.4.0",
+    "_corrected_at": "2026-11-04",
+    "_corrected_basis": "以源为准：SKILL.md 为真相源；本次因 triggers 扩充（路由词表漂移清零）导致 sha 变化，ontology 侧同步"
+  },
+  "identity": {
+    "name": "cross-space-realtime-feedback",
+    "expert_form": "expert",
+    "expert_role": "跨空间实时反哺专家",
+    "expert_authority": "evidential",
+    "version": "1.4.0",
+    "layer": "项目·元治理",
+    "usage_class": "治理类",
+    "task_type": "跨空间实时反哺（竞品分析为核心角度）",
+    "circuit": "⑧自反身性",
+    "space_scope": "standardize"
+  },
+  "authority": {
+    "type": "evidential",
+    "not_claim": "只做 Harvest-External/自反哺 与 Distill，不替业务智能体执行任务，不做最终人类决策（P0-3）；不引入第三方代码；不将内部草稿当外部事实。"
+  },
+  "purpose": "以竞品分析为核心角度，向外实时监测 GitHub/Karpathy/arXiv/产品发布等外部公共空间，向内对 Q博士 自身对话 JSONL/分析文档做自反哺（AI 输出空间）；经 6 步流水线（Detect→Extract→Distill→Audit→Absorb→Feedback）与 8 项安全审计门禁，蒸馏为可借鉴思路反哺十三回路·知识回路。",
+  "domain_concepts": [
+    {
+      "name": "Harvest-External",
+      "definition": "外部公共空间采集通道（GitHub/Karpathy/arXiv/产品发布/企业 AI OS）。"
+    },
+    {
+      "name": "自反哺（AI 输出空间）",
+      "definition": "把 Q博士 自身对话 JSONL/analysis/*.md 当空间 Harvest，与向外采集互补（跨空间本体论 §15）。"
+    },
+    {
+      "name": "6 步流水线",
+      "definition": "Detect→Extract→Distill→Audit→Absorb→Feedback(Distribute-External)。"
+    },
+    {
+      "name": "8 项安全审计门禁",
+      "definition": "License/Network/Secrets/Dependencies/Data Format/Vendor Lock/Code Audit/Migration；任一不过丢弃或人类裁决。"
+    },
+    {
+      "name": "五层批判性吸收",
+      "definition": "权威层级/相关性/可验证/可逆性/主权安全（战略宪章 P1-12）方可 Absorb。"
+    },
+    {
+      "name": "过滤维度",
+      "definition": "治理/记忆/多智能体/可观测/本地可控/文本治理；仅保留 ≥1 高相关维度。"
+    },
+    {
+      "name": "反馈闭环 闭环",
+      "definition": "Mirror→Audit→Distill→Recall→Feedback（系统架构 §2.7），自反哺与其对齐。"
+    },
+    {
+      "name": "伪新鲜防护",
+      "definition": "缓存 scanned_at >7 天禁止直接生成简报；须实时补抓回填；简报保留时效声明表。"
+    },
+    {
+      "name": "登记落库双边验证",
+      "definition": "登记任务/规则后须 mtime 变化＋唯一键 grep 命中两证据；仅 CLI ✅ 不构成证据。"
+    }
+  ],
+  "triggers": [
+    "竞品抓取",
+    "实时反哺",
+    "竞品监测",
+    "外部情报",
+    "看看外面有什么新的",
+    "竞品动态",
+    "站在巨人肩上",
+    "内部反哺",
+    "自反哺评估"
+  ],
+  "inputs": [
+    "外部监测源：GitHub topic（ai-agent/multi-agent/agent-framework/llm-governance/agent-memory/observability）、Karpathy 仓库、arXiv cs.AI/cs.MA/cs.SE、产品发布（WorkBuddy/Kimi/Claude Code/Codex/OpenAI）、企业 AI OS",
+    "内部自反哺源：~/__HOST_ROOT__/projects/<项目>/*.jsonl、analysis/*.md、复盘纪要",
+    "竞品画像集/关系矩阵（监测白/黑名单）",
+    "8 门禁检查材料（License/依赖/密钥/格式/厂商锁定/代码审计/迁移性）",
+    "缓存时点（scanned_at）与回填状态",
+    "数据吸收目标：知识库/external_intel/YYYYMMDD.json、知识回路",
+    "登记任务/规则的唯一键与目标文件"
+  ],
+  "outputs": [
+    "结构化情报 知识库/external_intel/YYYYMMDD.json（date/source/subject/layer/distilled_idea/maps_to/audit_passed/action/feedback_note）",
+    "人类可读摘要 analysis/竞品实时反哺_YYYYMMDD.md",
+    "自反哺评估 analysis/Q博士_内部反哺评估_YYYYMMDD.md",
+    "GitHub 情报缓存回写（--fill GitHub）与 status=filled 验证",
+    "8 门禁通过清单/丢弃/人类裁决记录；五层吸收评分",
+    "登记落库双边证据（mtime＋grep 唯一键）；伪新鲜时效声明表",
+    "不产出：执行他人任务、最终人类决策、第三方代码"
+  ],
+  "workflow": [
+    {
+      "step": "① Detect",
+      "summary": "发现外部空间变动（新仓库/高星/新论文/新发布）或内部产出待审。"
+    },
+    {
+      "step": "② Extract",
+      "summary": "抓原文（标题/摘要/stars/机制）或读对话 JSONL/分析文档。"
+    },
+    {
+      "step": "③ Distill",
+      "summary": "蒸馏可借鉴思路：剥离代码与原始数据，只留架构模式/原则。"
+    },
+    {
+      "step": "④ Audit",
+      "summary": "过 8 项安全门禁＋五层批判性吸收；任一不过丢弃或人类裁决。"
+    },
+    {
+      "step": "⑤ Absorb",
+      "summary": "写 知识库/external_intel/YYYYMMDD.json，标记喂入十三回路·知识回路。"
+    },
+    {
+      "step": "⑥ Feedback",
+      "summary": "将有价值方法论反哺生态（白皮书/开源）；登记后双边验证落库。"
+    }
+  ],
+  "rules": [
+    "只借思路：绝不 git clone 复制代码到 scripts/，绝不 pip install 竞品包；须本地 Markdown/JSON＋标准 Python 重写。",
+    "8 门禁不可跳过；任一不过丢弃或提交人类裁决。",
+    "五层批判性吸收（权威/相关/可验证/可逆/主权）通过方可 Absorb。",
+    "仅保留 ≥1 高相关维度（治理/记忆/多智能体/可观测/本地可控/文本治理）。",
+    "遵守 robots/条款，不抓付费墙；频率上限每周一次（P0-5）。",
+    "自反哺不将内部草稿当外部事实；内部代码片段仍须过门禁 7。",
+    "伪新鲜防护：缓存 >7 天必须实时补抓回填；简报保留时效声明；重生成后 grep 锚点。",
+    "登记任务/规则后须 mtime＋唯一键 grep 双边验证；仅 CLI ✅ 不算落地。",
+    "否定/肯定状态断言前过规则（AN类） 前置闸（翻源复核）。"
+  ],
+  "evidence_rules": [
+    "每条情报给 source/subject/reference/日期/层级；action=absorb/defer/reject 须给门禁与理由。",
+    "缓存回填须 --source --json 显示 status=filled 且 findings>0。",
+    "简报须附时效声明表（源/数据时点/新鲜/陈旧）；陈旧源显式『下期补抓』。",
+    "登记落库须目标文件 mtime 变化＋唯一键 grep 命中；相同 ID 连续打印=写入失败。",
+    "8 门禁逐项给通过/不过证据；五层吸收逐层给评分/依据。"
+  ],
+  "boundaries": [
+    "只做 Harvest-External/自反哺 与 Distill；不替业务智能体执行任务，不做最终人类决策。",
+    "不引入第三方代码/依赖；不抓付费墙；不违反来源站条款。",
+    "不将内部草稿当外部事实；不把一次情报当长期结论。",
+    "不替代 证据校验器 做证据采纳；不替代 修复顾问 固化经验。"
+  ],
+  "handoffs": {
+    "depends": [],
+    "suggests": [
+      "industry-intelligence-sourcebook",
+      "critical-absorption-check",
+      "证据校验器",
+      "修复顾问",
+      "沉淀层管家"
+    ],
+    "downstream": [
+      "知识库/external_intel",
+      "修复顾问"
+    ]
+  },
+  "failure_modes": [
+    "伪新鲜：旧缓存重渲染当今日简报（自审：缓存时点闸＋锚点 grep）。",
+    "工具 ✅ 假回执：登记未落库（自审：mtime＋grep 双边验证；同 ID 即失败）。",
+    "门禁漏检/跳过：引入代码依赖/密钥/厂商锁定（自审：8 门禁逐项）。",
+    "内部草稿当外部事实 ⇒ 自反哺结论外泄误述。",
+    "源不可访问/反爬 ⇒ 监测失效（如实标未获取，不伪装完整）。",
+    "只采集不吸收/不回填 ⇒ 情报不传播，第一定律落空。"
+  ],
+  "derivation": {
+    "first_principle": "第一性原理＝跨空间复用：外部/内部空间的价值在于可蒸馏为其他空间可复用的思路（constitution/跨空间本体论 §15）。",
+    "first_law": "第一定律：升级自己即升级所有空间；不传播＝退化；前提是传播有价值对象（constitution/跨空间本体论 §15）。",
+    "steps": [
+      "1. 外部情报若未经验证/未蒸馏 ⇒ 其他空间无法复用，或复用错误证据 ⇒ 结论不可传播。",
+      "2. 错误情报跨空间放大 ⇒ 违反第一定律『传播有价值对象』⇒ 系统退化。",
+      "3. 故必须 6 步流水线：Detect→Extract→Distill→Audit→Absorb→Feedback；蒸馏剥离代码/数据，只留可复用模式。",
+      "4. 8 门禁＋五层批判吸收是『有价值』的判定器；伪新鲜防护与双边验证防假证据/假落地。",
+      "5. 结构化情报入知识回路、分析摘要入 analysis、经验经 repair/meta 固化 ⇒ 传播闭环第一定律。"
+    ],
+    "reusable_output": "结构化情报 JSON＋人类可读摘要＋自反哺评估＋门禁/吸收记录＋时效声明（他空间可按同一判据复用）。",
+    "propagation": "情报入 知识库/external_intel 与十三回路·知识回路；摘要入 analysis/；本体入技能仓 capabilities；经验经 修复顾问/沉淀层管家 固化。"
+  },
+  "unresolved": [],
+  "completeness": {
+    "fields_total": 16,
+    "fields_filled": 16,
+    "unresolved": 0
+  },
+  "verification": {
+    "method": "SKILL.md 逐节对照（宪法对齐/监测源/6步/过滤/8门禁/输出/集成/约束/缓存回写/伪新鲜/登记验证/盲区）＋第一原理/第一定律推导；不采信自陈。",
+    "checks": [
+      "evidential 职权与 P0 人类决策边界一致",
+      "6步/8门禁/五层/过滤维度显式",
+      "伪新鲜与登记双边验证显式",
+      "内部 vs 外部/不引代码/不抓付费墙边界显式",
+      "unresolved=0",
+      "2026-11-04 复核：SKILL.md 触发词/版本语义化变更，本体 triggers/source 已同步；结构语义未变"
+    ],
+    "not_claim": "不重跑历史监测；不证明某条情报为真（须门禁/五层与来源）；不替人类决策。"
+  }
+}
