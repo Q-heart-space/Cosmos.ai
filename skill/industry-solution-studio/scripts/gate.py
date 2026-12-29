@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-# > **版本**：v2.1 | **类型**：🛠️ | **日期**：2026-12-28 | **状态**：活跃
+# > **版本**：v2.2 | **类型**：🛠️ | **日期**：2026-12-29 | **状态**：活跃
 # > **用途**：一键门禁——L1 内容审计（29 项）＋ L2 内容自洽（13 项·可选）＋ L3 格式校验（30 项·可选）＋ L4 结构（编号连续性）
 # > **依赖**：scripts/content_audit.py；可选外部技能 report-content-coherence / report-verify（装了才跑，没装显式 SKIP 不阻断）
 # > **判据域**：单份 Markdown 全文 | **量具**：子进程回执/正则/编号序列 | **窗口**：全文
 # > **来源**：整合自业务空间行业推演 _tools/gate.py v1.0
 # > **变更**：v1.0→v2.0（2026-12-28）①去本机硬编码路径改解析式 ②外部门禁缺失时 SKIP 不阻断 ③L4 适配 v3.5 十章 `## N 标题` 格式 ④新增 --self-test
 # > **变更**：v2.0→v2.1（2026-12-28）①L2 不再在技能目录写临时文件（只读安装态会 PermissionError·实测复现）→ 改 `python -c` 直接执行；②全部子进程改用 argv 列表＋`PYTHONDONTWRITEBYTECODE=1`（不在只读技能目录/外部技能目录产生 __pycache__）
-"""一键门禁 gate.py v2.1
+# > **变更**：v2.1→v2.2（2026-12-29）外部技能探测增「插件安装态」：`~/.your-project/plugins/cache/<市场>/<插件>/<版本>/skills/`（及 .codebuddy/.claude 同构）＋ 按技能分别定位（coherence 与 verify 可分布在两个不同目录）
+"""一键门禁 gate.py v2.2
 用法：python gate.py <文档.md> | --self-test
 输出：四层检查总账 + 放行判定；退出码 0 放行 / 1 阻断 / 2 用法错误
 """
@@ -46,19 +47,51 @@ def run_argv(argv, cwd=None):
         return '[ERR] %s' % e
 
 
-def find_skills_dir():
-    """返回含有外部门禁的宿主技能目录；找不到返回 None（解析式，不写死）。"""
-    cands = []
+def _skill_roots():
+    """候选技能根目录（解析式·不写死）：
+    ① env QDR_SKILLS_DIR
+    ② 本技能所在 skills 目录（平铺技能 / 插件内 skills/ 两种都算）
+    ③ 宿主用户技能目录 ~/.your-project/skills、~/.dsh/skills
+    ④ 插件安装态：<home>/{.workbuddy,.codebuddy,.claude}/plugins/cache/<市场>/<插件>/<版本>/skills
+    """
+    roots = []
     env = os.environ.get('QDR_SKILLS_DIR')
     if env:
-        cands.append(Path(env))
+        roots.append(Path(env))
     if SKILL_ROOT.parent.name.lower() == 'skills':
-        cands.append(SKILL_ROOT.parent)
-    cands.append(Path.home() / '.workbuddy' / 'skills')
-    cands.append(Path.home() / '.dsh' / 'skills')
-    for c in cands:
-        if (c / 'report-content-coherence').is_dir() or (c / 'report-verify').is_dir():
-            return c
+        roots.append(SKILL_ROOT.parent)
+    home = Path.home()
+    roots.append(home / '.workbuddy' / 'skills')
+    roots.append(home / '.dsh' / 'skills')
+    for base_name in ('.workbuddy', '.codebuddy', '.claude'):
+        cache = home / base_name / 'plugins' / 'cache'
+        try:
+            for p in sorted(cache.glob('*/*/*/skills')):
+                if p.is_dir():
+                    roots.append(p)
+        except OSError:
+            pass
+    seen, out = set(), []
+    for r in roots:
+        try:
+            k = str(r.resolve())
+        except OSError:
+            k = str(r)
+        if k not in seen:
+            seen.add(k)
+            out.append(r)
+    return out
+
+
+def find_skill_dir(name, marker):
+    """按技能名找技能目录；marker 为该技能必须存在的相对文件（证明这份是能用的安装）。"""
+    for root in _skill_roots():
+        d = root / name
+        try:
+            if (d / marker).exists():
+                return d
+        except OSError:
+            continue
     return None
 
 
@@ -71,12 +104,11 @@ def layer1_audit(path):
             'warn': int(m.group(3)) if m else 0, 'fails': fails}
 
 
-def layer2_coherence(path, skills_dir):
-    if not skills_dir:
+def layer2_coherence(path):
+    d = find_skill_dir('report-content-coherence', 'references/coherence_check.py')
+    if not d:
         return 0, 'SKIP（未找到 report-content-coherence）'
-    ref = skills_dir / 'report-content-coherence' / 'references'
-    if not (ref / 'coherence_check.py').exists():
-        return 0, 'SKIP（未找到 coherence_check.py）'
+    ref = d / 'references'
     code = (
         "import sys, io, contextlib\n"
         "sys.path.insert(0, r'%s')\n"
@@ -94,14 +126,11 @@ def layer2_coherence(path, skills_dir):
     return (int(m.group(1)) if m else 0), out.strip()[:120]
 
 
-def layer3_verify(path, skills_dir):
-    if not skills_dir:
+def layer3_verify(path):
+    vdir = find_skill_dir('report-verify', '_report_validator.py')
+    if not vdir:
         return 'SKIP（未找到 report-verify）'
-    vdir = skills_dir / 'report-verify'
-    vp = vdir / '_report_validator.py'
-    if not vp.exists():
-        return 'SKIP（未找到 _report_validator.py）'
-    out = run_argv([sys.executable, str(vp), '--md', str(path)], cwd=str(vdir))
+    out = run_argv([sys.executable, str(vdir / '_report_validator.py'), '--md', str(path)], cwd=str(vdir))
     if '全部通过' in out:
         return '✅ 全部通过'
     if 'ERROR' in out:
@@ -129,8 +158,10 @@ def _self_test():
     out = run('"%s" "%s" --self-test' % (sys.executable, AUDIT))
     ok = ('PASS' in out) and ('FAIL' not in out)
     print('  [正控] content_audit --self-test:', 'PASS' if ok else 'FAIL')
-    sd = find_skills_dir()
-    print('  [信息] 外部技能目录:', str(sd) if sd else '未找到（外部门禁将 SKIP，不阻断）')
+    d2 = find_skill_dir('report-content-coherence', 'references/coherence_check.py')
+    d3 = find_skill_dir('report-verify', '_report_validator.py')
+    print('  [信息] report-content-coherence:', str(d2) if d2 else '未找到（该层将 SKIP）')
+    print('  [信息] report-verify:', str(d3) if d3 else '未找到（该层将 SKIP）')
     print('  --self-test:', 'PASS' if ok else 'FAIL')
     return 0 if ok else 1
 
@@ -145,10 +176,12 @@ def main():
     if not os.path.exists(path):
         print('文件不存在: %s' % path)
         return 2
-    skills_dir = find_skills_dir()
+    d2 = find_skill_dir('report-content-coherence', 'references/coherence_check.py')
+    d3 = find_skill_dir('report-verify', '_report_validator.py')
     print('=' * 72)
     print('一键门禁 · %s' % os.path.basename(path))
-    print('外部技能目录: %s' % (str(skills_dir) if skills_dir else '未找到（L2/L3 将 SKIP）'))
+    print('外部技能: coherence=%s | verify=%s' % (
+        str(d2) if d2 else '未找到（SKIP）', str(d3) if d3 else '未找到（SKIP）'))
     print('=' * 72)
 
     r1 = layer1_audit(path)
@@ -156,10 +189,10 @@ def main():
     for code, msg in r1['fails']:
         print('     ❌ %s %s' % (code, msg[:60]))
 
-    f2, msg2 = layer2_coherence(path, skills_dir)
+    f2, msg2 = layer2_coherence(path)
     print('\n[L2] coherence（13 项·可选）: %s' % msg2)
 
-    msg3 = layer3_verify(path, skills_dir)
+    msg3 = layer3_verify(path)
     print('\n[L3] report-verify（30 项·可选）: %s' % msg3)
 
     r4 = layer4_structure(path)
