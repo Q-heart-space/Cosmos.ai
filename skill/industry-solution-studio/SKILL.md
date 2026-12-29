@@ -140,7 +140,7 @@ python -X utf8 scripts/content_audit.py <样例方案.md> # 期望: 29 PASS / 0 
 |:--|:--|:--|
 | 1.0.0 | 2026-12-28 | 首建：整合行业推演 5 份提示词/骨架/规则/判据 + content_audit/gate/derive_external/rule_intake + 行业配置（新增 laser.yaml 与 lexicon.laser）；content_audit 默认识别改配置优先；gate 去本机硬编码并支持外部门禁 SKIP；脚本补标准头与自检 |
 | 1.0.1 | 2026-12-28 | 补运行前提（Python/PyYAML/编码）；缺 PyYAML 时 A30 显式 FAIL（不再静默 PASS）；M3 统一为「按 skeleton_external.md 九章骨架重编」并移除误导性 derive_external 调用；新增 references/skeleton_external.md；资产表与盲区说明同步 |
-| 1.0.2 | 2026-12-29 | gate.py v2.2：外部技能探测增「插件安装态」（`~/.your-project/plugins/cache/<市场>/<插件>/<版本>/skills/`，及 .codebuddy/.claude 同构），coherence 与 verify 可分布在两个不同目录 |
+| 1.0.2 | 2026-12-29 | gate.py v2.2：外部技能探测增「插件安装态」（`<home>/<宿主目录>/plugins/cache/<市场>/<插件>/<版本>/skills/`，及 .codebuddy/.claude 同构），coherence 与 verify 可分布在两个不同目录 |
 
 ## 能力边界（Limitations）
 
