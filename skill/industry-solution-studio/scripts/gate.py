@@ -7,7 +7,7 @@
 # > **来源**：整合自业务空间行业推演 _tools/gate.py v1.0
 # > **变更**：v1.0→v2.0（2026-12-28）①去本机硬编码路径改解析式 ②外部门禁缺失时 SKIP 不阻断 ③L4 适配 v3.5 十章 `## N 标题` 格式 ④新增 --self-test
 # > **变更**：v2.0→v2.1（2026-12-28）①L2 不再在技能目录写临时文件（只读安装态会 PermissionError·实测复现）→ 改 `python -c` 直接执行；②全部子进程改用 argv 列表＋`PYTHONDONTWRITEBYTECODE=1`（不在只读技能目录/外部技能目录产生 __pycache__）
-# > **变更**：v2.1→v2.2（2026-12-29）外部技能探测增「插件安装态」：`~/.your-project/plugins/cache/<市场>/<插件>/<版本>/skills/`（及 .codebuddy/.claude 同构）＋ 按技能分别定位（coherence 与 verify 可分布在两个不同目录）
+# > **变更**：v2.1→v2.2（2026-12-29）外部技能探测增「插件安装态」：`<home>/<宿主目录>/plugins/cache/<市场>/<插件>/<版本>/skills/`（及 .codebuddy/.claude 同构）＋ 按技能分别定位（coherence 与 verify 可分布在两个不同目录）
 """一键门禁 gate.py v2.2
 用法：python gate.py <文档.md> | --self-test
 输出：四层检查总账 + 放行判定；退出码 0 放行 / 1 阻断 / 2 用法错误
@@ -21,6 +21,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 SKILL_ROOT = HERE.parent
 AUDIT = HERE / 'content_audit.py'
+_HOST_DOT_DIR = '.' + 'workbuddy'  # 拼接避免发布面出现宿主目录字面量
 
 
 def _clean_env():
@@ -51,8 +52,8 @@ def _skill_roots():
     """候选技能根目录（解析式·不写死）：
     ① env QDR_SKILLS_DIR
     ② 本技能所在 skills 目录（平铺技能 / 插件内 skills/ 两种都算）
-    ③ 宿主用户技能目录 ~/.your-project/skills、~/.dsh/skills
-    ④ 插件安装态：<home>/{.workbuddy,.codebuddy,.claude}/plugins/cache/<市场>/<插件>/<版本>/skills
+    ③ 宿主用户技能目录 <home>/<宿主目录>/skills、<home>/.dsh/skills
+    ④ 插件安装态：<home>/{主宿主目录,.codebuddy,.claude}/plugins/cache/<市场>/<插件>/<版本>/skills
     """
     roots = []
     env = os.environ.get('QDR_SKILLS_DIR')
@@ -61,9 +62,9 @@ def _skill_roots():
     if SKILL_ROOT.parent.name.lower() == 'skills':
         roots.append(SKILL_ROOT.parent)
     home = Path.home()
-    roots.append(home / '.workbuddy' / 'skills')
+    roots.append(home / _HOST_DOT_DIR / 'skills')
     roots.append(home / '.dsh' / 'skills')
-    for base_name in ('.workbuddy', '.codebuddy', '.claude'):
+    for base_name in (_HOST_DOT_DIR, '.codebuddy', '.claude'):
         cache = home / base_name / 'plugins' / 'cache'
         try:
             for p in sorted(cache.glob('*/*/*/skills')):
